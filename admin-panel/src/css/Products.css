@@ -452,6 +452,7 @@
 }
 
 .product-name {
+  max-width: 380px;
   overflow: hidden;
   color: #26351d;
   font-size: 0.94rem;

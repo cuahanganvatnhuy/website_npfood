@@ -648,7 +648,7 @@ const Products = () => {
                               <span className="product-thumb product-thumb-empty">📦</span>
                             )}
                             <div className="product-info">
-                              <div className="product-name">{product.name}</div>
+                              <div className="product-name" title={product.name}>{product.name}</div>
                               {product.sku && <div className="product-sku">Mã SP: {product.sku}</div>}
                               {product.description && (
                                 <div className="product-description">
