@@ -14,7 +14,7 @@
 }
 
 .loyalty-eyebrow {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -22,7 +22,7 @@
 
 .loyalty-page-heading h2 {
   margin-top: 6px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 600;
 }
@@ -73,8 +73,8 @@
   flex: 0 0 37px;
   place-items: center;
   border-radius: 11px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 0.75rem;
   font-weight: 650;
 }
@@ -124,8 +124,8 @@
 }
 
 .loyalty-input-with-suffix:focus-within {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .loyalty-input-with-suffix input {
@@ -152,21 +152,21 @@
   gap: 9px;
   margin: 0 23px 22px;
   padding: 12px 14px;
-  border: 1px solid #ebe7db;
+  border: 1px solid #e5edd9;
   border-radius: 10px;
-  background: #f9f8f3;
+  background: #f7faf2;
   color: #66745b;
   font-size: 0.78rem;
   line-height: 1.5;
 }
 
 .loyalty-example > span {
-  color: #98884e;
+  color: #77984e;
   font-size: 1rem;
 }
 
 .loyalty-example strong {
-  color: #f7d56f;
+  color: #0b9f5b;
 }
 
 .loyalty-add-tier {
@@ -175,7 +175,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 8px;
   background: #fff;
-  color: #6b5a21;
+  color: #416b21;
   cursor: pointer;
   font: inherit;
   font-size: 0.75rem;
@@ -212,8 +212,8 @@
   align-self: center;
   place-items: center;
   border-radius: 9px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
   font-size: 0.7rem;
   font-weight: 600;
 }
@@ -247,8 +247,8 @@
 }
 
 .loyalty-tier-row input:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .loyalty-tier-hint {
@@ -264,15 +264,15 @@
 }
 
 .loyalty-feedback.error {
-  border: 1px solid #f0efd7;
-  background: #fffff2;
-  color: #a19837;
+  border: 1px solid #f0dcd7;
+  background: #fff5f2;
+  color: #a14837;
 }
 
 .loyalty-feedback.success {
-  border: 1px solid #eae5d6;
-  background: #f7f3ea;
-  color: #6f5f23;
+  border: 1px solid #e0ecd4;
+  background: #f1f8e9;
+  color: #456f23;
 }
 
 .loyalty-form-actions {
@@ -287,8 +287,8 @@
   padding: 0 15px;
   border: 0;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;
@@ -298,7 +298,7 @@
 .loyalty-refresh-button {
   border: 1px solid #dfe7d5;
   background: #fff;
-  color: #6b5a21;
+  color: #416b21;
 }
 
 .loyalty-save-button:disabled,

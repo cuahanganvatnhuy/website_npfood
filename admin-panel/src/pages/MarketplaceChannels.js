@@ -27,7 +27,7 @@ const isExternalHttpUrl = (value) => {
 const getMarketplaceErrorMessage = (error, fallback) => {
   const errorDetails = `${error?.code || ''} ${error?.message || ''}`.toUpperCase();
   if (errorDetails.includes('PERMISSION_DENIED') || errorDetails.includes('PERMISSION DENIED')) {
-    return 'Firebase đang chặn quyền ghi. Hãy publish database.rules.json và đăng nhập bằng tài khoản quản trị.';
+    return 'Firebase đang chặn quyền ghi. Hãy publish database.rules.json và đăng nhập bằng tài khoản admin@gmail.com.';
   }
   return error?.message || fallback;
 };

@@ -19,7 +19,7 @@
 
 .store-vouchers-eyebrow,
 .store-flash-sale-eyebrow {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 650;
   letter-spacing: 0.12em;
@@ -28,7 +28,7 @@
 .store-vouchers-heading h1,
 .store-flash-sale-heading h1 {
   margin-top: 6px;
-  color: #ffbf00;
+  color: #07834b;
   font-size: clamp(2rem, 3.2vw, 2.8rem);
   font-weight: 650;
   line-height: 1.15;
@@ -85,21 +85,21 @@
   width: 32px;
   height: 32px;
   place-items: center;
-  border: 1px solid #e7e2d5;
+  border: 1px solid #dfe7d5;
   border-radius: 50%;
   background: #fff;
-  color: #ffbf00;
+  color: #0b9f5b;
   cursor: pointer;
   font: inherit;
   font-size: 1.2rem;
 }
 
 .store-vouchers-pagination button:hover {
-  background: #f5f1e5;
+  background: #eff5e5;
 }
 
 .store-vouchers-pagination button:focus-visible {
-  outline: 2px solid #f7d56f;
+  outline: 2px solid #32bd76;
   outline-offset: 2px;
 }
 
@@ -110,7 +110,7 @@
   border: 1px solid #e8ebdf;
   border-radius: 17px;
   background: #fff;
-  box-shadow: 0 8px 22px rgba(247, 213, 111, 0.06);
+  box-shadow: 0 8px 22px rgba(38, 53, 29, 0.06);
 }
 
 .store-voucher-card::before,
@@ -143,8 +143,8 @@
 .store-voucher-tag {
   padding: 6px 9px;
   border-radius: 999px;
-  background: #f5f1e5;
-  color: #ffbf00;
+  background: #eff5e5;
+  color: #0b9f5b;
   font-size: 0.64rem;
   font-weight: 650;
   letter-spacing: 0.05em;
@@ -177,14 +177,14 @@
   gap: 10px;
   margin-top: 16px;
   padding: 9px;
-  border: 1px dashed #d9d1bb;
+  border: 1px dashed #cbd9bb;
   border-radius: 10px;
-  background: #faf8f4;
+  background: #f8faf4;
 }
 
 .store-voucher-code-row code {
   overflow: hidden;
-  color: #ffbf00;
+  color: #0b9f5b;
   font-size: 0.83rem;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -195,10 +195,10 @@
   min-height: 34px;
   flex: 0 0 auto;
   padding: 0 10px;
-  border: 1px solid #e7e2d5;
+  border: 1px solid #dfe7d5;
   border-radius: 8px;
   background: #fff;
-  color: #6b5721;
+  color: #416b21;
   cursor: pointer;
   font: inherit;
   font-size: 0.72rem;
@@ -215,8 +215,8 @@
   padding: 0 12px;
   border: 0;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.78rem;
@@ -225,8 +225,8 @@
 }
 
 .store-voucher-claim-button:hover:not(:disabled) {
-  background: #f7d56f;
-  color: #30271f;
+  background: #07834b;
+  color: #fff;
 }
 
 .store-voucher-claim-button:disabled {
@@ -241,7 +241,7 @@
 
 .store-vouchers-claim-notice {
   margin-bottom: 16px;
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.82rem;
 }
 
@@ -258,10 +258,10 @@
 .store-vouchers-copy-error {
   margin-bottom: 16px;
   padding: 10px 12px;
-  border: 1px solid #f0e9d7;
+  border: 1px solid #f0dcd7;
   border-radius: 9px;
-  background: #fffcf2;
-  color: #a18537;
+  background: #fff5f2;
+  color: #a14837;
   font-size: 0.82rem;
 }
 
@@ -272,7 +272,7 @@
   justify-items: center;
   gap: 10px;
   padding: 28px;
-  border: 1px dashed #e0dbcd;
+  border: 1px dashed #d8e0cd;
   border-radius: 17px;
   background: #fff;
   color: #718067;
@@ -298,15 +298,15 @@
   margin-top: 4px;
   padding: 0 13px;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   font-size: 0.8rem;
   font-weight: 550;
   text-decoration: none;
 }
 
 .store-vouchers-error strong {
-  color: #a18537;
+  color: #a14837;
 }
 
 .store-vouchers-error button {

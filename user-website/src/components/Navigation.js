@@ -131,7 +131,7 @@ const Navigation = ({ cartCount = 0, user = null, isChatOpen = false, onToggleCh
     { path: '/', label: 'Trang chủ' },
     { path: '/products', label: 'Sản phẩm' },
     { path: '/flash-sale', label: 'Flash Sale' },
-    { path: '/about', label: 'Về Hạt Việt Food' },
+    { path: '/about', label: 'Về NP Food' },
     { path: '/news', label: 'Tin tức' },
     { path: '/contact', label: 'Liên hệ' }
   ];
@@ -149,8 +149,8 @@ const Navigation = ({ cartCount = 0, user = null, isChatOpen = false, onToggleCh
     >
       <div className="store-nav-container">
         <Link to="/" className="store-nav-brand" onClick={() => setIsMenuOpen(false)}>
-          <img src="/hatviet-logo.png" alt="Hạt Việt Food" className="store-nav-logo" />
-          <span><strong>HẠT VIỆT FOOD</strong><small>DINH DƯỠNG TRỌN VẸN</small></span>
+          <img src="/logo.png" alt="NP Food" className="store-nav-logo" />
+          <span><strong>NP FOOD</strong><small>DINH DƯỠNG TRỌN VẸN</small></span>
         </Link>
 
         <button

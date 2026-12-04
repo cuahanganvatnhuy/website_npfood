@@ -185,11 +185,11 @@ const CustomerChatWidget = ({ user, onClose }) => {
   });
 
   return (
-    <section className="customer-chat-panel" role="dialog" aria-label="Nhắn tin với Hạt Việt Food">
+    <section className="customer-chat-panel" role="dialog" aria-label="Nhắn tin với NP Food">
       <header className="customer-chat-header">
         <img src="/logo.png" alt="" />
         <div>
-          <strong>Cửa hàng Hạt Việt Food</strong>
+          <strong>Cửa Hàng NP FOOD</strong>
           <span><i aria-hidden="true" /> Thường trả lời trong 1 giờ</span>
         </div>
         <button type="button" onClick={onClose} aria-label="Đóng cửa sổ chat">×</button>
@@ -199,7 +199,7 @@ const CustomerChatWidget = ({ user, onClose }) => {
         <div className="customer-chat-login">
           <span aria-hidden="true">💬</span>
           <strong>Đăng nhập để nhắn tin với shop</strong>
-          <p>Đăng nhập để lưu cuộc trò chuyện và nhận phản hồi từ Hạt Việt Food.</p>
+          <p>Đăng nhập để lưu cuộc trò chuyện và nhận phản hồi từ NP Food.</p>
           <Link to="/login" onClick={onClose}>Đăng nhập</Link>
         </div>
       ) : (
@@ -211,7 +211,7 @@ const CustomerChatWidget = ({ user, onClose }) => {
               <div className="customer-chat-welcome">
                 <span aria-hidden="true">👋</span>
                 <strong>Xin chào {user.displayName || 'bạn'}!</strong>
-                <p>Bạn cần Hạt Việt Food tư vấn gì? Hãy gửi tin nhắn bên dưới nhé.</p>
+                <p>Bạn cần NP Food tư vấn gì? Hãy gửi tin nhắn bên dưới nhé.</p>
               </div>
             ) : messages.map((message) => (
               <div

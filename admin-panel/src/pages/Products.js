@@ -167,8 +167,8 @@ const Products = () => {
       ...current,
       name,
       slug: createProductSeoSlug(name),
-      metaTitle: truncateSeoText(name ? `${name} | Hạt Việt Food` : '', 70),
-      imageAlt: name ? `${name} - Hạt Việt Food` : ''
+      metaTitle: truncateSeoText(name ? `${name} | NP Food` : '', 70),
+      imageAlt: name ? `${name} - NP Food` : ''
     }));
   };
 
@@ -191,9 +191,9 @@ const Products = () => {
       categoryId: product.categoryId || '',
       imageUrls: getProductImages(product),
       slug: product.slug || createProductSeoSlug(product.name),
-      metaTitle: product.metaTitle || truncateSeoText(product.name ? `${product.name} | Hạt Việt Food` : '', 70),
+      metaTitle: product.metaTitle || truncateSeoText(product.name ? `${product.name} | NP Food` : '', 70),
       metaDescription: product.metaDescription || getSeoMetaDescription(product.description),
-      imageAlt: product.imageAlt || (product.name ? `${product.name} - Hạt Việt Food` : ''),
+      imageAlt: product.imageAlt || (product.name ? `${product.name} - NP Food` : ''),
       isActive: product.isActive !== false,
       isPurchasable: product.isPurchasable !== false
     });
@@ -260,7 +260,7 @@ const Products = () => {
     event.preventDefault();
     const images = formData.imageUrls.slice(0, MAX_PRODUCT_IMAGES);
     const generatedSlug = createProductSeoSlug(formData.name);
-    const generatedMetaTitle = truncateSeoText(formData.name ? `${formData.name} | Hạt Việt Food` : '', 70);
+    const generatedMetaTitle = truncateSeoText(formData.name ? `${formData.name} | NP Food` : '', 70);
     const generatedMetaDescription = getSeoMetaDescription(formData.description);
     const productData = {
       ...formData,
@@ -268,7 +268,7 @@ const Products = () => {
       slug: createProductSeoSlug(formData.slug) || generatedSlug,
       metaTitle: truncateSeoText(formData.metaTitle || generatedMetaTitle, 70),
       metaDescription: truncateSeoText(formData.metaDescription || generatedMetaDescription, 160),
-      imageAlt: truncateSeoText(formData.imageAlt || (formData.name ? `${formData.name} - Hạt Việt Food` : ''), 125),
+      imageAlt: truncateSeoText(formData.imageAlt || (formData.name ? `${formData.name} - NP Food` : ''), 125),
       imageUrls: images,
       imageUrl: images[0] || '',
       price: Number(formData.price),
@@ -648,7 +648,7 @@ const Products = () => {
                               <span className="product-thumb product-thumb-empty">📦</span>
                             )}
                             <div className="product-info">
-                              <div className="product-name" title={product.name}>{product.name}</div>
+                              <div className="product-name">{product.name}</div>
                               {product.sku && <div className="product-sku">Mã SP: {product.sku}</div>}
                               {product.description && (
                                 <div className="product-description">
@@ -817,7 +817,7 @@ const Products = () => {
                           value={formData.imageAlt}
                           onChange={(event) => setFormData((current) => ({ ...current, imageAlt: event.target.value }))}
                           className="product-form-input"
-                          placeholder="Tên sản phẩm - Hạt Việt Food"
+                          placeholder="Tên sản phẩm - NP Food"
                           maxLength={125}
                         />
                         <small>{formData.imageAlt.length}/125 ký tự</small>

@@ -118,7 +118,7 @@ const Vouchers = ({ user }) => {
       <div className="store-vouchers-container">
         <header className="store-vouchers-heading">
           <div>
-            <span className="store-vouchers-eyebrow">ƯU ĐÃI TỪ HẠT VIỆT FOOD</span>
+            <span className="store-vouchers-eyebrow">ƯU ĐÃI TỪ NP FOOD</span>
             <h1>Voucher dành cho bạn</h1>
             <p>Lưu mã ưu đãi đang áp dụng và xem điều kiện sử dụng trước khi đặt hàng.</p>
           </div>
@@ -165,7 +165,7 @@ const Vouchers = ({ user }) => {
                       </span>
                       <span className="store-voucher-ticket" aria-hidden="true">✦</span>
                     </div>
-                    <h2>{voucher.name || 'Ưu đãi Hạt Việt Food'}</h2>
+                    <h2>{voucher.name || 'Ưu đãi NP Food'}</h2>
                     <strong className="store-voucher-discount">
                       {voucher.discountType === 'percent'
                         ? `Giảm ${Number(voucher.discountValue) || 0}%`

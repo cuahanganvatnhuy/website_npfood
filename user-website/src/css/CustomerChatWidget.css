@@ -8,10 +8,10 @@
   height: min(540px, calc(100dvh - 40px));
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid #e9e6dc;
+  border: 1px solid #e1e9dc;
   border-radius: 17px;
   background: #fff;
-  box-shadow: 0 16px 48px rgba(247, 213, 111, 0.22);
+  box-shadow: 0 16px 48px rgba(29, 47, 25, 0.22);
 }
 
 .customer-chat-header {
@@ -20,16 +20,16 @@
   align-items: center;
   gap: 11px;
   padding: 12px 15px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #07834b;
+  color: #fff;
 }
 
 .customer-chat-header img {
-  width: 82px;
-  height: 38px;
-  border-radius: 6px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
   background: #fff;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .customer-chat-header > div {
@@ -50,7 +50,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: rgba(48, 39, 31, 0.78);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 0.7rem;
 }
 
@@ -58,7 +58,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #e6d39e;
+  background: #9ce8a3;
 }
 
 .customer-chat-header button {
@@ -69,13 +69,13 @@
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: #30271f;
+  color: #fff;
   cursor: pointer;
   font-size: 1.5rem;
 }
 
 .customer-chat-header button:hover {
-  background: rgba(48, 39, 31, 0.1);
+  background: rgba(255, 255, 255, 0.14);
 }
 
 .customer-chat-messages {
@@ -86,7 +86,7 @@
   gap: 12px;
   overflow-y: auto;
   padding: 16px 14px;
-  background: #f9f8f5;
+  background: #f7f9f5;
 }
 
 .customer-chat-state {
@@ -132,19 +132,19 @@
   max-width: 84%;
   padding: 10px 12px 7px;
   border-radius: 13px;
-  box-shadow: 0 1px 2px rgba(247, 213, 111, 0.05);
+  box-shadow: 0 1px 2px rgba(30, 45, 28, 0.05);
 }
 
 .customer-chat-message.customer {
   align-self: flex-end;
   border-bottom-right-radius: 4px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
 }
 
 .customer-chat-message.shop {
   align-self: flex-start;
-  border: 1px solid #f0eee9;
+  border: 1px solid #edf0e9;
   border-bottom-left-radius: 4px;
   background: #fff;
   color: #34422f;
@@ -168,7 +168,7 @@
 
 .customer-chat-error {
   padding: 8px 13px 0;
-  color: #a18537;
+  color: #a14837;
   font-size: 0.74rem;
 }
 
@@ -193,7 +193,7 @@
   height: 48px;
   flex: 0 0 48px;
   border-radius: 7px;
-  background: #f3f1ed;
+  background: #f0f3ed;
   object-fit: cover;
 }
 
@@ -219,13 +219,13 @@
 }
 
 .customer-chat-product-card > div > span {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.74rem;
   font-weight: 650;
 }
 
 .customer-chat-compose {
-  border-top: 1px solid #eeece5;
+  border-top: 1px solid #e9eee5;
   background: #fff;
 }
 
@@ -238,7 +238,7 @@
   padding: 0 11px;
   border: 0;
   border-radius: 18px;
-  background: #f3f1ed;
+  background: #f0f3ed;
   color: #36422f;
   cursor: pointer;
   font: inherit;
@@ -247,8 +247,8 @@
 }
 
 .customer-chat-product-trigger:hover {
-  background: #eeebe2;
-  color: #ffbf00;
+  background: #e4eee2;
+  color: #07834b;
 }
 
 .customer-chat-form {
@@ -265,7 +265,7 @@
   flex: 1;
   resize: vertical;
   padding: 10px 11px;
-  border: 1px solid #e6e3da;
+  border: 1px solid #e0e6da;
   border-radius: 11px;
   outline: 0;
   color: #34422f;
@@ -274,8 +274,8 @@
 }
 
 .customer-chat-form textarea:focus {
-  border-color: #b79d54;
-  box-shadow: 0 0 0 3px rgba(247, 213, 111, 0.1);
+  border-color: #54b77e;
+  box-shadow: 0 0 0 3px rgba(11, 159, 91, 0.1);
 }
 
 .customer-chat-form button,
@@ -286,8 +286,8 @@
   place-items: center;
   border: 0;
   border-radius: 11px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 1.05rem;
@@ -295,7 +295,7 @@
 }
 
 .customer-chat-form button:disabled {
-  background: #c7c2b4;
+  background: #b6c8b3;
   cursor: not-allowed;
 }
 
@@ -319,7 +319,7 @@
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  background: rgba(247, 213, 111, 0.48);
+  background: rgba(18, 27, 16, 0.48);
 }
 
 .customer-chat-picker {
@@ -340,7 +340,7 @@
   align-items: center;
   justify-content: center;
   padding: 0 52px;
-  border-bottom: 1px solid #f0eee8;
+  border-bottom: 1px solid #edf0e8;
 }
 
 .customer-chat-picker-header h2 {
@@ -367,7 +367,7 @@
 }
 
 .customer-chat-picker-header button:hover {
-  background: #f3f1ed;
+  background: #f0f3ed;
 }
 
 .customer-chat-product-search {
@@ -377,7 +377,7 @@
   gap: 8px;
   margin: 12px 13px 5px;
   padding: 0 11px;
-  border: 1px solid #e6e3da;
+  border: 1px solid #e0e6da;
   border-radius: 9px;
   color: #75816f;
 }
@@ -407,7 +407,7 @@
   align-items: center;
   gap: 10px;
   padding: 13px;
-  border-bottom: 1px solid #f0eee8;
+  border-bottom: 1px solid #edf0e8;
 }
 
 .customer-chat-product-option > img,
@@ -415,7 +415,7 @@
   width: 58px;
   height: 58px;
   border-radius: 8px;
-  background: #f3f1ed;
+  background: #f0f3ed;
   object-fit: cover;
 }
 
@@ -457,8 +457,8 @@
   padding: 0 12px;
   border: 0;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.75rem;
@@ -482,17 +482,17 @@
 }
 
 .customer-chat-picker-error {
-  color: #a18537;
+  color: #a14837;
 }
 
 .customer-chat-picker-error button {
   justify-self: center;
   min-height: 34px;
   padding: 0 13px;
-  border: 1px solid #e6e3da;
+  border: 1px solid #e0e6da;
   border-radius: 8px;
   background: #fff;
-  color: #ffbf00;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
 }

@@ -1,6 +1,6 @@
 .banner-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .banner-page {
@@ -20,14 +20,14 @@
 .banner-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
 }
 
 .banner-page-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 550;
   line-height: 1.2;
@@ -49,8 +49,8 @@
   padding: 0 16px;
   border: 0;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.86rem;
@@ -62,7 +62,7 @@
 .banner-add-button:hover,
 .banner-save-button:hover:not(:disabled) {
   transform: translateY(-1px);
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .banner-add-button > span {
@@ -89,14 +89,14 @@
   flex: 0 0 38px;
   place-items: center;
   border-radius: 11px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 1.2rem;
 }
 
 .banner-summary-icon.active {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
   font-size: 0.95rem;
   font-weight: 600;
 }
@@ -112,7 +112,7 @@
 }
 
 .banner-summary strong {
-  color: #5b4c16;
+  color: #315b16;
   font-size: 1.08rem;
   line-height: 1;
 }
@@ -155,7 +155,7 @@
   position: relative;
   height: 190px;
   overflow: hidden;
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .banner-image {
@@ -194,7 +194,7 @@
   border: 1px solid rgba(255, 255, 255, 0.72);
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.93);
-  box-shadow: 0 2px 7px rgba(35, 32, 18, 0.1);
+  box-shadow: 0 2px 7px rgba(24, 35, 18, 0.1);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -218,11 +218,11 @@
 }
 
 .banner-status.active {
-  color: #f7d56f;
+  color: #07834b;
 }
 
 .banner-status.active i {
-  background: #f7d56f;
+  background: #0b9f5b;
 }
 
 .banner-status.inactive {
@@ -262,7 +262,7 @@
   display: block;
   overflow: hidden;
   margin-bottom: 10px;
-  color: #7b6a2d;
+  color: #557b2d;
   font-size: 0.76rem;
   text-decoration: none;
   text-overflow: ellipsis;
@@ -304,7 +304,7 @@
 
 .banner-order-actions button:hover:not(:disabled) {
   border-color: #b8cba7;
-  background: #f6f4ee;
+  background: #f3f7ed;
 }
 
 .banner-order-actions button:disabled {
@@ -326,11 +326,11 @@
 }
 
 .banner-edit {
-  color: #f7d56f;
+  color: #07834b;
 }
 
 .banner-edit:hover {
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .banner-toggle {
@@ -342,11 +342,11 @@
 }
 
 .banner-delete {
-  color: #a19837;
+  color: #a14837;
 }
 
 .banner-delete:hover {
-  background: #fffeed;
+  background: #fff0ed;
 }
 
 .banner-loading,
@@ -372,8 +372,8 @@
   height: 54px;
   place-items: center;
   border-radius: 16px;
-  background: #f4f1e9;
-  color: #7a692b;
+  background: #f0f5e8;
+  color: #507a2b;
   font-size: 1.6rem;
 }
 
@@ -389,12 +389,12 @@
 }
 
 .banner-error strong {
-  color: #8f8530;
+  color: #8f3e30;
 }
 
 .banner-error p {
   max-width: 560px;
-  color: #8a875e;
+  color: #8a665e;
   font-size: 0.86rem;
 }
 
@@ -404,7 +404,7 @@
   border: 1px solid #dfe5d6;
   border-radius: 8px;
   background: #fff;
-  color: #f7d56f;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;
@@ -430,7 +430,7 @@
   border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 24px 80px rgba(26, 23, 13, 0.25);
+  box-shadow: 0 24px 80px rgba(17, 26, 13, 0.25);
 }
 
 .banner-modal-header {
@@ -499,8 +499,8 @@
 
 .banner-form-group input:focus,
 .banner-form-group textarea:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .banner-form-row {
@@ -535,7 +535,7 @@
   border: 1px dashed #b8c8a9;
   border-radius: 10px;
   background: #fbfcf8;
-  color: #75621f;
+  color: #4b751f;
   cursor: pointer;
   text-align: center;
 }
@@ -596,7 +596,7 @@
 .banner-active-toggle input {
   width: 16px;
   height: 16px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
 }
 
 .banner-modal-footer {
@@ -632,7 +632,7 @@
 .banner-container input:focus-visible,
 .banner-container textarea:focus-visible,
 .banner-image-add:focus-visible {
-  outline: 3px solid rgba(247, 213, 111, 0.42);
+  outline: 3px solid rgba(11, 159, 91, 0.42);
   outline-offset: 2px;
 }
 

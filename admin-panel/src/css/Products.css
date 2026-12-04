@@ -1,13 +1,13 @@
 :root {
-  --primary-color: #f7d56f;
-  --primary-dark: #f7d56f;
-  --primary-light: #fff0bd;
-  --accent-color: #f7d56f;
+  --primary-color: #0b9f5b;
+  --primary-dark: #07834b;
+  --primary-light: #72d99c;
+  --accent-color: #32bd76;
 }
 
 .products-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .products-page {
@@ -27,14 +27,14 @@
 .products-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
 }
 
 .products-page-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 550;
   line-height: 1.2;
@@ -54,7 +54,7 @@
   border: 1px solid #e8eddc;
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 5px 16px rgba(135, 116, 37, 0.06);
+  box-shadow: 0 5px 16px rgba(7, 131, 75, 0.06);
 }
 
 .products-summary-icon {
@@ -64,7 +64,7 @@
   flex: 0 0 42px;
   place-items: center;
   border-radius: 12px;
-  background: #f6f2e9;
+  background: #e8f7ef;
   font-size: 1.25rem;
 }
 
@@ -81,7 +81,7 @@
 }
 
 .products-summary-stat strong {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 1.2rem;
   line-height: 1.1;
 }
@@ -138,7 +138,7 @@
   border: 1px solid #dfe5d6;
   border-radius: 9px;
   background: #fff;
-  color: #f7d56f;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;
@@ -149,7 +149,7 @@
 
 .product-spreadsheet-button:hover:not(:disabled) {
   border-color: #b8cea5;
-  background: #f7f5f0;
+  background: #f4f8ef;
 }
 
 .product-spreadsheet-button:disabled {
@@ -160,10 +160,10 @@
 .product-bulk-delete {
   min-height: 42px;
   padding: 0 12px;
-  border: 1px solid #f1eed2;
+  border: 1px solid #f1d7d2;
   border-radius: 9px;
-  background: #fffef2;
-  color: #ada044;
+  background: #fff4f2;
+  color: #ad5144;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;
@@ -172,7 +172,7 @@
 }
 
 .product-bulk-delete:hover:not(:disabled) {
-  background: #fffde3;
+  background: #ffe8e3;
 }
 
 .product-bulk-delete:disabled {
@@ -193,13 +193,13 @@
 }
 
 .product-bulk-action.is-selling {
-  border-color: #e0d8c2;
-  background: #f6f3ec;
-  color: #6c5812;
+  border-color: #cde3bf;
+  background: #f1f7eb;
+  color: #356c12;
 }
 
 .product-bulk-action.is-selling:hover:not(:disabled) {
-  background: #efebde;
+  background: #e7f1dc;
 }
 
 .product-bulk-action.is-view-only {
@@ -236,8 +236,8 @@
 }
 
 .product-search:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
   background: #fff;
 }
 
@@ -250,9 +250,9 @@
   padding: 0 16px;
   border: 0;
   border-radius: 10px;
-  background: linear-gradient(135deg, #f7d56f, #e8c35f);
-  box-shadow: 0 5px 12px rgba(135, 116, 37, 0.17);
-  color: #3a2a19;
+  background: linear-gradient(135deg, #0b9f5b, #07834b);
+  box-shadow: 0 5px 12px rgba(7, 131, 75, 0.17);
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.88rem;
@@ -268,7 +268,7 @@
 
 .product-add-button:hover {
   transform: translateY(-1px);
-  box-shadow: 0 8px 16px rgba(135, 116, 37, 0.22);
+  box-shadow: 0 8px 16px rgba(7, 131, 75, 0.22);
 }
 
 .product-add-button:focus-visible,
@@ -279,7 +279,7 @@
 .products-pagination button:focus-visible,
 .products-pagination select:focus-visible,
 .product-modal button:focus-visible {
-  outline: 3px solid rgba(247, 213, 111, 0.45);
+  outline: 3px solid rgba(11, 159, 91, 0.45);
   outline-offset: 2px;
 }
 
@@ -334,7 +334,7 @@
 .product-select-checkbox {
   width: 17px;
   height: 17px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
   cursor: pointer;
   vertical-align: middle;
 }
@@ -346,10 +346,10 @@
 .product-bulk-error {
   margin: 14px 24px 0;
   padding: 10px 12px;
-  border: 1px solid #f1eed2;
+  border: 1px solid #f1d7d2;
   border-radius: 9px;
-  background: #fffef2;
-  color: #ada044;
+  background: #fff4f2;
+  color: #ad5144;
   font-size: 0.84rem;
 }
 
@@ -412,8 +412,8 @@
 }
 
 .products-pagination-controls button:hover:not(:disabled) {
-  border-color: #f7d56f;
-  background: #f7f5f0;
+  border-color: #0b9f5b;
+  background: #f3f8ef;
 }
 
 .products-pagination-controls button:disabled {
@@ -452,7 +452,6 @@
 }
 
 .product-name {
-  max-width: 380px;
   overflow: hidden;
   color: #26351d;
   font-size: 0.94rem;
@@ -508,8 +507,8 @@
 }
 
 .product-status.is-active {
-  background: #f4f1e7;
-  color: #6c5812;
+  background: #edf6e5;
+  color: #356c12;
 }
 
 .product-status.is-inactive {
@@ -547,10 +546,10 @@
 
 .product-action-menu-trigger:hover,
 .product-action-menu-trigger[aria-expanded="true"] {
-  border-color: #d2c8ad;
-  background: #f7f5f0;
-  box-shadow: 0 3px 8px rgba(108, 88, 18, 0.12);
-  color: #6c5812;
+  border-color: #b9d6a9;
+  background: #f3f8ef;
+  box-shadow: 0 3px 8px rgba(53, 108, 18, 0.12);
+  color: #356c12;
 }
 
 .product-action-menu-trigger:hover {
@@ -558,7 +557,7 @@
 }
 
 .product-action-menu-trigger:focus-visible {
-  outline: 3px solid rgba(247, 213, 111, 0.28);
+  outline: 3px solid rgba(11, 159, 91, 0.28);
   outline-offset: 2px;
 }
 
@@ -605,12 +604,12 @@
 }
 
 .product-action-menu > button.is-danger {
-  color: #ada044;
+  color: #ad5144;
 }
 
 .product-action-menu > button.is-danger:hover,
 .product-action-menu > button.is-danger:focus-visible {
-  background: #fffeef;
+  background: #fff2ef;
 }
 
 .product-action-menu-divider {
@@ -637,13 +636,13 @@
 }
 
 .product-action.edit {
-  border-color: #e7e1d2;
-  background: #f6f3ec;
-  color: #6c5812;
+  border-color: #dce9d0;
+  background: #f1f7eb;
+  color: #356c12;
 }
 
 .product-action.edit:hover {
-  background: #efebde;
+  background: #e7f1dc;
 }
 
 .product-action.toggle {
@@ -657,13 +656,13 @@
 }
 
 .product-action.delete {
-  border-color: #f1eed2;
-  background: #fffef2;
-  color: #ada044;
+  border-color: #f1d7d2;
+  background: #fff4f2;
+  color: #ad5144;
 }
 
 .product-action.delete:hover {
-  background: #fffde3;
+  background: #ffe8e3;
 }
 
 .products-loading,
@@ -679,7 +678,7 @@
   margin: 0 auto 13px;
   place-items: center;
   border-radius: 16px;
-  background: #f6f2e9;
+  background: #e8f7ef;
   font-size: 1.6rem;
 }
 
@@ -703,7 +702,7 @@
   place-items: center;
   overflow-y: auto;
   padding: 20px;
-  background: rgba(39, 35, 18, 0.48);
+  background: rgba(25, 39, 18, 0.48);
   backdrop-filter: blur(3px);
 }
 
@@ -713,7 +712,7 @@
   border: 1px solid rgba(255, 255, 255, 0.6);
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 24px 70px rgba(38, 33, 16, 0.25);
+  box-shadow: 0 24px 70px rgba(23, 38, 16, 0.25);
 }
 
 .product-modal-header {
@@ -792,8 +791,8 @@
 }
 
 .product-form-input:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .product-form-textarea {
@@ -806,12 +805,12 @@
   padding: 16px;
   border: 1px solid #dfe9d5;
   border-radius: 12px;
-  background: #fff9e8;
+  background: #f8fbf5;
 }
 
 .product-seo-section legend {
   padding: 0 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.88rem;
   font-weight: 650;
 }
@@ -891,7 +890,7 @@
   overflow: hidden;
   padding: 3px 4px;
   border-radius: 5px;
-  background: rgba(135, 116, 37, 0.88);
+  background: rgba(7, 131, 75, 0.88);
   color: #fff;
   font-size: 0.62rem;
   font-weight: 500;
@@ -918,7 +917,7 @@
 }
 
 .product-image-remove:hover {
-  background: #a69535;
+  background: #a64035;
 }
 
 .product-image-add {
@@ -930,14 +929,14 @@
   border-style: dashed;
   border-color: #b8c8a9;
   background: #fbfcf8;
-  color: #75621f;
+  color: #4b751f;
   cursor: pointer;
   transition: border-color 140ms ease, background 140ms ease;
 }
 
 .product-image-add:hover {
-  border-color: #9c8842;
-  background: #f6f3ea;
+  border-color: #6f9c42;
+  background: #f1f7e9;
 }
 
 .product-image-add span {
@@ -983,7 +982,7 @@
 .product-checkbox input {
   width: 17px;
   height: 17px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
 }
 
 .product-modal-footer {
@@ -1008,13 +1007,13 @@
 }
 
 .product-modal-submit {
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
 }
 
 .product-modal-submit:hover {
   transform: translateY(-1px);
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .product-modal-submit:disabled {

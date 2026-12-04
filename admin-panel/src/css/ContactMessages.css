@@ -1,6 +1,6 @@
 .contact-messages-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .contact-messages-page {
@@ -20,14 +20,14 @@
 .contact-messages-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
 }
 
 .contact-messages-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 550;
   line-height: 1.2;
@@ -57,8 +57,8 @@
   height: 36px;
   place-items: center;
   border-radius: 11px;
-  background: #f4f1e9;
-  color: #79651e;
+  background: #f0f5e8;
+  color: #4a791e;
   font-size: 1.15rem;
 }
 
@@ -74,7 +74,7 @@
 }
 
 .contact-messages-count strong {
-  color: #5b4c16;
+  color: #315b16;
   font-size: 1.12rem;
   line-height: 1;
 }
@@ -102,9 +102,9 @@
 }
 
 .contact-inbox-tabs button.active {
-  border-color: #dad2bb;
-  background: #f6f2e9;
-  color: #f7d56f;
+  border-color: #b8ddc4;
+  background: #e8f7ef;
+  color: #07834b;
 }
 
 .contact-inbox-tabs button span {
@@ -114,7 +114,7 @@
   place-items: center;
   padding: 0 5px;
   border-radius: 10px;
-  background: rgba(247, 213, 111, 0.1);
+  background: rgba(11, 159, 91, 0.1);
   font-size: 0.68rem;
 }
 
@@ -146,7 +146,7 @@
   gap: 3px;
   padding: 14px 9px;
   border-right: 1px solid #edf0e8;
-  background: #fcfbf9;
+  background: #fbfcf9;
 }
 
 .customer-chat-filter-sidebar h3 {
@@ -175,8 +175,8 @@
 
 .customer-chat-filter-sidebar button:hover,
 .customer-chat-filter-sidebar button.active {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
 }
 
 .customer-chat-filter-sidebar button strong {
@@ -303,7 +303,7 @@
 
 .customer-chat-customer-profile > a {
   flex: 0 0 auto;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.68rem;
   text-decoration: none;
 }
@@ -346,7 +346,7 @@
 }
 
 .customer-chat-detail-tabs button.active {
-  color: #f7d56f;
+  color: #07834b;
 }
 
 .customer-chat-detail-tabs button.active::after {
@@ -355,7 +355,7 @@
   bottom: 0;
   left: 7px;
   height: 2px;
-  background: #f7d56f;
+  background: #0b9f5b;
   content: '';
 }
 
@@ -488,7 +488,7 @@
 
 .customer-chat-detail-product span,
 .customer-chat-voucher-card span {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.66rem;
 }
 
@@ -499,8 +499,8 @@
   padding: 0 10px;
   border: 0;
   border-radius: 7px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.67rem;
@@ -535,7 +535,7 @@
 }
 
 .customer-chat-detail-state.error {
-  color: #a19837;
+  color: #a14837;
 }
 
 .customer-chat-conversation-header {
@@ -592,7 +592,7 @@
 .customer-chat-admin-message.shop {
   align-self: flex-end;
   border-bottom-right-radius: 4px;
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .customer-chat-admin-message > span {
@@ -643,7 +643,7 @@
 }
 
 .customer-chat-admin-product small {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.7rem;
   font-weight: 600;
 }
@@ -690,8 +690,8 @@
   padding: 0 14px;
   border: 0;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.78rem;
@@ -706,7 +706,7 @@
 
 .customer-chat-admin-error {
   padding: 0 13px 8px;
-  color: #a19837;
+  color: #a14837;
   font-size: 0.75rem;
 }
 
@@ -743,13 +743,13 @@
 }
 
 .contact-inbox-filters button:hover {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
 }
 
 .contact-inbox-filters button.active {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
 }
 
 .contact-inbox-filters button span {
@@ -759,7 +759,7 @@
   place-items: center;
   padding: 0 5px;
   border-radius: 10px;
-  background: rgba(247, 213, 111, 0.1);
+  background: rgba(11, 159, 91, 0.1);
   font-size: 0.68rem;
 }
 
@@ -776,8 +776,8 @@
 }
 
 .contact-inbox-search:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .contact-inbox-layout {
@@ -814,7 +814,7 @@
 
 .contact-message-item.selected {
   background: #f5f8ee;
-  box-shadow: inset 3px 0 #8c772c;
+  box-shadow: inset 3px 0 #5c8c2c;
 }
 
 .contact-message-item.unread .contact-message-list-content > span:first-child strong {
@@ -829,8 +829,8 @@
   flex: 0 0 38px;
   place-items: center;
   border-radius: 50%;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 0.88rem;
   font-weight: 600;
 }
@@ -891,7 +891,7 @@
   flex: 0 0 7px;
   margin-top: 6px;
   border-radius: 50%;
-  background: #f7d56f;
+  background: #0b9f5b;
 }
 
 .contact-inbox-empty {
@@ -912,8 +912,8 @@
   height: 52px;
   place-items: center;
   border-radius: 15px;
-  background: #f4f1e9;
-  color: #7a692b;
+  background: #f0f5e8;
+  color: #507a2b;
   font-size: 1.4rem;
 }
 
@@ -957,8 +957,8 @@
 }
 
 .contact-message-type.commerce {
-  background: #f6f2e9;
-  color: #79651e;
+  background: #e8f7ef;
+  color: #4a791e;
 }
 
 .contact-message-detail-header h3 {
@@ -992,7 +992,7 @@
 }
 
 .contact-message-contact a {
-  color: #7b6a2d;
+  color: #557b2d;
   font-size: 0.78rem;
   text-decoration: none;
   overflow-wrap: anywhere;
@@ -1082,40 +1082,40 @@
 }
 
 .contact-message-mark-read {
-  color: #f7d56f;
+  color: #07834b;
 }
 
 .contact-message-mark-read:hover {
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .contact-message-reply {
-  border-color: #f7d56f;
-  background: #f7d56f;
-  color: #3a2a19;
+  border-color: #0b9f5b;
+  background: #0b9f5b;
+  color: #fff;
   text-decoration: none;
 }
 
 .contact-message-reply:hover {
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .contact-message-call {
-  color: #7b6a2d;
+  color: #557b2d;
   text-decoration: none;
 }
 
 .contact-message-call:hover {
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .contact-message-delete {
-  border-color: #f0efd7;
-  color: #a19837;
+  border-color: #f0dcd7;
+  color: #a14837;
 }
 
 .contact-message-delete:hover {
-  background: #fffeed;
+  background: #fff0ed;
 }
 
 .contact-message-detail-placeholder {
@@ -1141,7 +1141,7 @@
 }
 
 .contact-messages-error strong {
-  color: #8f8530;
+  color: #8f3e30;
 }
 
 .contact-messages-error p {
@@ -1155,7 +1155,7 @@
   border: 1px solid #dfe5d6;
   border-radius: 8px;
   background: #fff;
-  color: #f7d56f;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;
@@ -1164,7 +1164,7 @@
 
 .contact-messages-container button:focus-visible,
 .contact-messages-container input:focus-visible {
-  outline: 3px solid rgba(247, 213, 111, 0.42);
+  outline: 3px solid rgba(11, 159, 91, 0.42);
   outline-offset: 2px;
 }
 

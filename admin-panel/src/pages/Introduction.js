@@ -107,7 +107,7 @@ const Introduction = () => {
                       type="text"
                       value={introduction.title || ''}
                       onChange={(event) => setIntroduction({ ...introduction, title: event.target.value })}
-                      placeholder="Ví dụ: Câu chuyện Hạt Việt Food"
+                      placeholder="Ví dụ: Câu chuyện NP Food"
                       required
                     />
                   </div>

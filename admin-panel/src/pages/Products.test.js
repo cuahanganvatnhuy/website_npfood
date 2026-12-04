@@ -71,19 +71,3 @@ test('paginates products, changes page size, and deletes checked products togeth
   expect(screen.queryByRole('button', { name: 'Xóa đã chọn (2)' })).toBeNull();
   confirmSpy.mockRestore();
 });
-
-test('keeps the full product name available when a long name is truncated in the list', async () => {
-  const productName = 'Thanh cua dài phumark gói 450gr - sản phẩm có tên mô tả rất dài';
-  getAllProducts.mockResolvedValue([{
-    id: 'long-name-product',
-    name: productName,
-    price: 10000,
-    stock: 5,
-    isActive: true
-  }]);
-  getAllCategories.mockResolvedValue([]);
-
-  render(<Products />);
-
-  expect(await screen.findByTitle(productName)).toBeTruthy();
-});

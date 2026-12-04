@@ -678,7 +678,7 @@ const CustomerAccount = ({ user, authReady, onAuthenticated }) => {
         <div className="store-account-dashboard">
           <aside className="store-account-sidebar">
             <section className="store-account-member-card">
-              <span className="store-account-eyebrow">THÀNH VIÊN HẠT VIỆT FOOD</span>
+              <span className="store-account-eyebrow">THÀNH VIÊN NP FOOD</span>
               <h2>{accountName || 'Khách hàng'}</h2>
               <p>{customerProfile?.phone || user.phoneNumber || 'Chưa cập nhật số điện thoại'}</p>
               <div className="store-account-member-points">
@@ -997,11 +997,11 @@ const CustomerAccount = ({ user, authReady, onAuthenticated }) => {
                       {unclaimedVouchers.map((voucher) => (
                         <article className="store-account-voucher-card" key={voucher.id}>
                           <span className="store-account-voucher-icon">
-                            <img src="/logo.png" alt="Hạt Việt Food" />
+                            <img src="/logo.png" alt="NP Food" />
                           </span>
                           <div className="store-account-voucher-details">
                             <strong>{formatVoucherDiscount(voucher)}</strong>
-                            <p>{voucher.name || 'Ưu đãi Hạt Việt Food'}</p>
+                            <p>{voucher.name || 'Ưu đãi NP Food'}</p>
                             <small>
                               {Number(voucher.minOrder) > 0
                                 ? `Đơn từ ${Number(voucher.minOrder).toLocaleString('vi-VN')}₫`
@@ -1053,12 +1053,12 @@ const CustomerAccount = ({ user, authReady, onAuthenticated }) => {
                           key={voucher.id}
                         >
                           <span className="store-account-voucher-icon">
-                            <img src="/logo.png" alt="Hạt Việt Food" />
+                            <img src="/logo.png" alt="NP Food" />
                           </span>
                           <div className="store-account-voucher-details">
                             <span className="store-account-customer-voucher-status">{statusLabel}</span>
                             <strong>{formatVoucherDiscount(voucher)}</strong>
-                            <p>{voucher.name || 'Ưu đãi Hạt Việt Food'}</p>
+                            <p>{voucher.name || 'Ưu đãi NP Food'}</p>
                             {Number(voucher.minOrder) > 0 && (
                               <small>Đơn tối thiểu {Number(voucher.minOrder).toLocaleString('vi-VN')}₫</small>
                             )}
@@ -1186,7 +1186,7 @@ const CustomerAccount = ({ user, authReady, onAuthenticated }) => {
   return (
     <div className="store-account-page">
       <section className="store-account-card">
-        <span className="store-account-eyebrow">{isRegister ? 'THÀNH VIÊN HẠT VIỆT FOOD' : 'CHÀO MỪNG BẠN'}</span>
+        <span className="store-account-eyebrow">{isRegister ? 'THÀNH VIÊN NP FOOD' : 'CHÀO MỪNG BẠN'}</span>
         <h1>{isRegister ? 'Đăng ký tài khoản' : 'Đăng nhập'}</h1>
         <p className="store-account-description">
           {isRegister ? 'Tạo tài khoản để đặt hàng và tích điểm thành viên.' : 'Đăng nhập để tiếp tục đặt hàng.'}

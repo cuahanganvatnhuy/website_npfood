@@ -1,6 +1,6 @@
 .admin-settings-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .admin-settings-page {
@@ -20,14 +20,14 @@
 .admin-settings-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.1em;
 }
 
 .admin-settings-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 500;
   line-height: 1.2;
@@ -45,8 +45,8 @@
   height: 46px;
   place-items: center;
   border-radius: 14px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 1.35rem;
 }
 
@@ -58,7 +58,7 @@
   padding: 16px 18px;
   border: 1px solid #e8ebdf;
   border-radius: 14px;
-  background: linear-gradient(110deg, #f6f2e9, #fff);
+  background: linear-gradient(110deg, #e8f7ef, #fff);
 }
 
 .admin-settings-note-icon {
@@ -68,8 +68,8 @@
   flex: 0 0 40px;
   place-items: center;
   border-radius: 12px;
-  background: #f2eee1;
-  color: #f7d56f;
+  background: #dff4e8;
+  color: #07834b;
   font-size: 1.1rem;
 }
 
@@ -95,8 +95,8 @@
   flex: 0 0 auto;
   padding: 6px 9px;
   border-radius: 20px;
-  background: #f2eee1;
-  color: #f7d56f;
+  background: #dff4e8;
+  color: #07834b;
   font-size: 0.61rem;
   font-weight: 500;
   letter-spacing: 0.05em;
@@ -130,8 +130,8 @@
 
 .admin-settings-email-fields > input[type="email"]:focus,
 .admin-settings-email-fields > input[type="url"]:focus {
-  border-color: #f7d56f;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #0b9f5b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .admin-settings-email-fields > small {
@@ -148,7 +148,7 @@
   padding: 11px 13px;
   border: 1px solid #e5eee7;
   border-radius: 10px;
-  background: #fbfaf7;
+  background: #f7fbf8;
   cursor: pointer;
 }
 
@@ -156,7 +156,7 @@
   width: 17px;
   height: 17px;
   margin-top: 1px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
 }
 
 .admin-settings-email-enabled span {
@@ -213,8 +213,8 @@
   flex: 0 0 auto;
   padding: 6px 9px;
   border-radius: 20px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
   font-size: 0.69rem;
 }
 
@@ -267,7 +267,7 @@
   width: 18px;
   height: 18px;
   flex: 0 0 18px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
   cursor: pointer;
 }
 
@@ -293,11 +293,11 @@
 }
 
 .admin-settings-error {
-  color: #a69d3d;
+  color: #a64e3d;
 }
 
 .admin-settings-success {
-  color: #f7d56f;
+  color: #0b9f5b;
 }
 
 .admin-settings-actions {
@@ -323,19 +323,19 @@
 }
 
 .admin-settings-actions button.admin-settings-test {
-  border-color: #e5e0d1;
-  background: #fff9e8;
-  color: #f7d56f;
+  border-color: #cfe7d7;
+  background: #f5fbf7;
+  color: #07834b;
 }
 
 .admin-settings-actions button.admin-settings-test:hover:not(:disabled) {
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .admin-settings-actions button.admin-settings-save {
-  border-color: #f7d56f;
-  background: #f7d56f;
-  color: #3a2a19;
+  border-color: #0b9f5b;
+  background: #0b9f5b;
+  color: #fff;
 }
 
 .admin-settings-actions button:disabled {
@@ -344,7 +344,7 @@
 }
 
 .admin-settings-actions button.admin-settings-save:hover {
-  background: #e8c35f;
+  background: #07834b;
 }
 
 @media (max-width: 650px) {

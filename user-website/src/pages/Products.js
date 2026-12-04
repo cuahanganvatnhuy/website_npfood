@@ -21,7 +21,7 @@ const getProductImages = (product) => {
 
 const updateProductMetadata = (product) => {
   if (!product) return;
-  const title = product.metaTitle || `${product.name || 'Sản phẩm'} | Hạt Việt Food`;
+  const title = product.metaTitle || `${product.name || 'Sản phẩm'} | NP Food`;
   const description = product.metaDescription || getProductDescriptionText(product.description).replace(/\s+/g, ' ').trim().slice(0, 160);
   document.title = title;
 
@@ -107,7 +107,7 @@ const Products = ({ addToCart }) => {
       description: getProductDescriptionText(selectedProduct.description),
       image: getProductSeoImageUrls(selectedProduct),
       sku: selectedProduct.sku || undefined,
-      brand: { '@type': 'Brand', name: 'Hạt Việt Food' },
+      brand: { '@type': 'Brand', name: 'NP Food' },
       ...(selectedProduct.isPurchasable !== false ? {
         offers: {
           '@type': 'Offer',
@@ -123,7 +123,7 @@ const Products = ({ addToCart }) => {
 
     return () => {
       script.remove();
-      document.title = 'Hạt Việt Food';
+      document.title = 'NP Food';
     };
   }, [selectedProduct]);
 
@@ -460,7 +460,7 @@ const Products = ({ addToCart }) => {
       <div className="store-products-container">
         <header className="store-products-heading">
           <div>
-            <span className="store-eyebrow">GIAN HÀNG HẠT VIỆT FOOD</span>
+            <span className="store-eyebrow">GIAN HÀNG NP FOOD</span>
             <h1>{selectedCategoryName || 'Sản phẩm'}</h1>
             <p>Chọn sản phẩm yêu thích, đặt hàng nhanh chóng ngay tại cửa hàng.</p>
           </div>

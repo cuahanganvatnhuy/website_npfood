@@ -1,4 +1,4 @@
-# Hạt Việt Food — Website cửa hàng
+# NP Food — Website cửa hàng
 
 Website bán hàng React kết nối Firebase Realtime Database, dùng chung dữ liệu với `admin-panel`.
 

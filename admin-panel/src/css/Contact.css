@@ -1,6 +1,6 @@
 .store-contact-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .store-contact-page {
@@ -20,14 +20,14 @@
 .store-contact-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
 }
 
 .store-contact-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 550;
   line-height: 1.2;
@@ -49,8 +49,8 @@
   padding: 0 15px;
   border: 0;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.85rem;
@@ -62,7 +62,7 @@
 .store-contact-inbox-link:hover,
 .store-contact-save:hover:not(:disabled) {
   transform: translateY(-1px);
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .store-contact-inbox-link > span {
@@ -115,8 +115,8 @@
   height: 38px;
   place-items: center;
   border-radius: 11px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 1.35rem;
 }
 
@@ -163,8 +163,8 @@
 }
 
 .store-contact-field input:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .store-contact-field input::placeholder {
@@ -216,8 +216,8 @@
   height: 48px;
   place-items: center;
   border-radius: 15px;
-  background: linear-gradient(140deg, #f7d56f, #f7d56f);
-  color: #3a2a19;
+  background: linear-gradient(140deg, #72d99c, #0b9f5b);
+  color: white;
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -225,7 +225,7 @@
 
 .store-contact-preview-body > h3 {
   margin-top: 13px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 1.35rem;
   font-weight: 600;
 }
@@ -280,14 +280,14 @@
   border: 1px solid #e2e9d8;
   border-radius: 20px;
   background: #f7f9f2;
-  color: #75621f;
+  color: #4b751f;
   font-size: 0.74rem;
   font-weight: 500;
   text-decoration: none;
 }
 
 .store-contact-socials > a:hover {
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .store-contact-state,
@@ -303,7 +303,7 @@
 }
 
 .store-contact-error strong {
-  color: #8f8530;
+  color: #8f3e30;
 }
 
 .store-contact-error p {
@@ -317,7 +317,7 @@
   border: 1px solid #dfe5d6;
   border-radius: 8px;
   background: #fff;
-  color: #f7d56f;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;

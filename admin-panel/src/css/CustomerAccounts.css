@@ -14,7 +14,7 @@
 }
 
 .customer-eyebrow {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -22,7 +22,7 @@
 
 .customer-page-heading h2 {
   margin-top: 6px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 600;
 }
@@ -44,7 +44,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 9px;
   background: #fff;
-  color: #67561d;
+  color: #3c671d;
   cursor: pointer;
   font: inherit;
   font-size: 0.83rem;
@@ -59,17 +59,17 @@
 .customer-points-sync-message {
   margin: -7px 0 16px;
   padding: 10px 12px;
-  border: 1px solid #e9e4d6;
+  border: 1px solid #dcebd4;
   border-radius: 9px;
-  background: #f7f3ea;
-  color: #6f5f23;
+  background: #f1f8e9;
+  color: #456f23;
   font-size: 0.8rem;
 }
 
 .customer-points-sync-message.error {
-  border-color: #f0efd7;
-  background: #fffff2;
-  color: #a19837;
+  border-color: #f0dcd7;
+  background: #fff5f2;
+  color: #a14837;
 }
 
 .customer-stats-grid {
@@ -87,7 +87,7 @@
   border: 1px solid #e8eddc;
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 5px 16px rgba(135, 116, 37, 0.05);
+  box-shadow: 0 5px 16px rgba(7, 131, 75, 0.05);
 }
 
 .customer-stats-grid article > span {
@@ -97,8 +97,8 @@
   flex: 0 0 42px;
   place-items: center;
   border-radius: 12px;
-  background: #f6f2e9;
-  color: #79651e;
+  background: #e8f7ef;
+  color: #4a791e;
   font-size: 1.2rem;
   font-weight: 600;
 }
@@ -114,7 +114,7 @@
 }
 
 .customer-stats-grid strong {
-  color: #3d351a;
+  color: #263d1a;
   font-size: 1.2rem;
 }
 
@@ -160,8 +160,8 @@
 }
 
 .customer-table-header input:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
   background: #fff;
 }
 
@@ -228,7 +228,7 @@
 }
 
 .customer-points {
-  color: #f7d56f;
+  color: #0b9f5b;
   white-space: nowrap;
 }
 
@@ -243,20 +243,20 @@
   padding: 6px 9px;
   border-radius: 999px;
   background: #f5f7ef;
-  color: #786b3b;
+  color: #58783b;
   font-size: 0.72rem;
   font-weight: 500;
   white-space: nowrap;
 }
 
 .customer-status {
-  background: #f5f1e8;
-  color: #79682b;
+  background: #eef6e7;
+  color: #4c792b;
 }
 
 .customer-status.inactive {
-  background: #fffeed;
-  color: #a19837;
+  background: #fff0ed;
+  color: #a14837;
 }
 
 .customer-row-actions {
@@ -271,7 +271,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 8px;
   background: #fff;
-  color: #6b5a21;
+  color: #416b21;
   cursor: pointer;
   font: inherit;
   font-size: 0.72rem;
@@ -280,17 +280,17 @@
 }
 
 .customer-row-actions button:hover {
-  background: #f6f4ee;
+  background: #f3f7ed;
 }
 
 .customer-row-actions button.deactivate {
-  border-color: #f0f0da;
-  background: #fffff6;
-  color: #a19837;
+  border-color: #f0dfda;
+  background: #fff8f6;
+  color: #a14837;
 }
 
 .customer-row-actions button.activate {
-  color: #f7d56f;
+  color: #0b9f5b;
 }
 
 .customer-state {
@@ -310,7 +310,7 @@
   height: 54px;
   place-items: center;
   border-radius: 16px;
-  background: #f4f1e9;
+  background: #f0f5e8;
   font-size: 1.5rem;
 }
 
@@ -323,7 +323,7 @@
 }
 
 .customer-error strong {
-  color: #a19837;
+  color: #a14837;
 }
 
 .customer-modal-backdrop {
@@ -345,7 +345,7 @@
   border: 1px solid #edf0e8;
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 24px 70px rgba(32, 28, 14, 0.25);
+  box-shadow: 0 24px 70px rgba(20, 32, 14, 0.25);
 }
 
 .customer-modal > header {
@@ -359,7 +359,7 @@
 
 .customer-modal > header h3 {
   margin-top: 5px;
-  color: #3d351a;
+  color: #263d1a;
   font-size: 1.2rem;
 }
 
@@ -438,11 +438,11 @@
 }
 
 .customer-point-history .earned {
-  color: #f7d56f;
+  color: #0b9f5b;
 }
 
 .customer-point-history .deducted {
-  color: #a19837;
+  color: #a14837;
 }
 
 .customer-point-history > div span,
@@ -461,7 +461,7 @@
 }
 
 .customer-order-history > div strong {
-  color: #f7d56f;
+  color: #0b9f5b;
 }
 
 .customer-order-history > div span {

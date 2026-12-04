@@ -13,7 +13,7 @@ const gmailUser = defineSecret('GMAIL_USER');
 const gmailAppPassword = defineSecret('GMAIL_APP_PASSWORD');
 const emailSettingsPath = 'adminSettings/emailNotifications';
 const deliveryPath = 'adminEmailNotificationDeliveries';
-const adminEmails = new Set(['admin@gmail.com', 'adminhatviet@gmail.com']);
+const adminEmail = 'admin@gmail.com';
 
 const escapeHtml = (value) => String(value)
   .replaceAll('&', '&amp;')
@@ -88,7 +88,7 @@ const sendNotificationEmail = async ({ eventId, eventType, subject, text, html }
   try {
     const { user, transport } = getMailer();
     const result = await transport.sendMail({
-      from: `"HẠT VIỆT FOOD" <${user}>`,
+      from: `"NP FOOD" <${user}>`,
       to: settings.recipientEmail.trim(),
       subject,
       text,
@@ -112,9 +112,9 @@ exports.notifyNewOrder = onValueCreated({
   const order = event.data.val() || {};
   const orderNumber = order.orderNumber || event.params.orderId;
   const customerName = order.customer?.name || order.customerName || order.name || 'Khách hàng';
-  const subject = `HẠT VIỆT FOOD: Bạn có đơn hàng mới #${safeSubjectValue(orderNumber)}`;
+  const subject = `NP FOOD: Bạn có đơn hàng mới #${safeSubjectValue(orderNumber)}`;
   const text = `${customerName} vừa đặt đơn hàng #${orderNumber}. Vui lòng mở trang quản trị để xem chi tiết.`;
-  const html = `<p><strong>${escapeHtml(customerName)}</strong> vừa đặt đơn hàng <strong>#${escapeHtml(orderNumber)}</strong>.</p><p>Vui lòng mở trang quản trị HẠT VIỆT FOOD để xem chi tiết đơn hàng.</p>`;
+  const html = `<p><strong>${escapeHtml(customerName)}</strong> vừa đặt đơn hàng <strong>#${escapeHtml(orderNumber)}</strong>.</p><p>Vui lòng mở trang quản trị NP FOOD để xem chi tiết đơn hàng.</p>`;
 
   await sendNotificationEmail({
     eventId: event.id,
@@ -133,9 +133,9 @@ exports.notifyContactMessage = onValueCreated({
 }, async (event) => {
   const message = event.data.val() || {};
   const senderName = message.name || message.email || 'Khách hàng';
-  const subject = 'HẠT VIỆT FOOD: Bạn có tin nhắn liên hệ mới';
+  const subject = 'NP FOOD: Bạn có tin nhắn liên hệ mới';
   const text = `Bạn có tin nhắn liên hệ mới từ ${senderName}. Vui lòng mở trang quản trị để xem nội dung.`;
-  const html = `<p>Bạn có tin nhắn liên hệ mới từ <strong>${escapeHtml(senderName)}</strong>.</p><p>Vui lòng mở trang quản trị HẠT VIỆT FOOD để xem nội dung.</p>`;
+  const html = `<p>Bạn có tin nhắn liên hệ mới từ <strong>${escapeHtml(senderName)}</strong>.</p><p>Vui lòng mở trang quản trị NP FOOD để xem nội dung.</p>`;
 
   await sendNotificationEmail({
     eventId: event.id,
@@ -159,7 +159,7 @@ exports.notifyCustomerChatMessage = onValueCreated({
   const messageText = String(message.text || '').trim();
   const customerEmail = String(message.email || '').trim();
   const product = message.product || null;
-  const subject = `HẠT VIỆT FOOD: Bạn có tin nhắn chat mới từ ${safeSubjectValue(senderName)}`;
+  const subject = `NP FOOD: Bạn có tin nhắn chat mới từ ${safeSubjectValue(senderName)}`;
   const text = [
     `Bạn có tin nhắn mới từ ${senderName}.`,
     customerEmail ? `Email: ${customerEmail}` : '',
@@ -171,7 +171,7 @@ exports.notifyCustomerChatMessage = onValueCreated({
     customerEmail ? `<p>Email: ${escapeHtml(customerEmail)}</p>` : '',
     messageText ? `<p><strong>Nội dung:</strong> ${escapeHtml(messageText)}</p>` : '',
     product?.name ? `<p><strong>Sản phẩm:</strong> ${escapeHtml(product.name)}</p>` : '',
-    '<p>Vui lòng mở trang quản trị HẠT VIỆT FOOD để xem và trả lời cuộc trò chuyện.</p>'
+    '<p>Vui lòng mở trang quản trị NP FOOD để xem và trả lời cuộc trò chuyện.</p>'
   ].join('');
 
   await sendNotificationEmail({
@@ -203,8 +203,8 @@ exports.notifyLowStock = onValueWritten({
 
   const productName = product.name || 'Sản phẩm';
   const subject = stock <= 0
-    ? `HẠT VIỆT FOOD: Sản phẩm đã hết hàng - ${safeSubjectValue(productName)}`
-    : `HẠT VIỆT FOOD: Sản phẩm sắp hết hàng - ${safeSubjectValue(productName)}`;
+    ? `NP FOOD: Sản phẩm đã hết hàng - ${safeSubjectValue(productName)}`
+    : `NP FOOD: Sản phẩm sắp hết hàng - ${safeSubjectValue(productName)}`;
   const text = stock <= 0
     ? `${productName} hiện đã hết hàng.`
     : `${productName} chỉ còn ${stock} sản phẩm.`;
@@ -225,7 +225,7 @@ exports.sendTestNotificationEmail = onCall({
   region: 'us-central1',
   secrets: [gmailUser, gmailAppPassword]
 }, async (request) => {
-  if (!adminEmails.has(request.auth?.token.email?.toLowerCase())) {
+  if (request.auth?.token.email?.toLowerCase() !== adminEmail) {
     throw new HttpsError('permission-denied', 'Chỉ quản trị viên mới được gửi email kiểm tra.');
   }
 
@@ -238,9 +238,9 @@ exports.sendTestNotificationEmail = onCall({
   try {
     const { user, transport } = getMailer();
     await transport.sendMail({
-      from: `"HẠT VIỆT FOOD" <${user}>`,
+      from: `"NP FOOD" <${user}>`,
       to: settings.recipientEmail.trim(),
-      subject: 'HẠT VIỆT FOOD: Email kiểm tra cài đặt',
+      subject: 'NP FOOD: Email kiểm tra cài đặt',
       text: 'Gửi thành công. Cài đặt gửi thông báo Gmail đang hoạt động.',
       html: '<p>Gửi thành công. Cài đặt gửi thông báo Gmail đang hoạt động.</p>'
     });

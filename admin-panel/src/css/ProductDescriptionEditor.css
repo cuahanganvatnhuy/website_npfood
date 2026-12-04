@@ -11,7 +11,7 @@
   gap: 5px;
   padding: 7px;
   border-bottom: 1px solid #e8ecdf;
-  background: #faf8f5;
+  background: #f8faf5;
 }
 
 .product-description-toolbar button {
@@ -32,8 +32,8 @@
 
 .product-description-toolbar button:hover {
   border-color: #dce7d1;
-  background: #f3f0e7;
-  color: #f7d56f;
+  background: #edf4e6;
+  color: #07834b;
 }
 
 .product-description-toolbar .is-bold {

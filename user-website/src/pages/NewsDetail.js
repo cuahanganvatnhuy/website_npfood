@@ -47,7 +47,7 @@ const NewsDetail = () => {
 
   useEffect(() => {
     if (!news) return undefined;
-    const title = news.metaTitle || `${news.title || 'Tin tức'} | Hạt Việt Food`;
+    const title = news.metaTitle || `${news.title || 'Tin tức'} | NP Food`;
     const description = String(news.metaDescription || news.summary || getNewsContentText(news.content))
       .replace(/\s+/g, ' ')
       .trim()
@@ -88,11 +88,11 @@ const NewsDetail = () => {
       image: images,
       datePublished: news.createdAt || undefined,
       dateModified: news.updatedAt || news.createdAt || undefined,
-      author: { '@type': 'Person', name: news.author || 'Hạt Việt Food' },
+      author: { '@type': 'Person', name: news.author || 'NP Food' },
       publisher: {
         '@type': 'Organization',
-        name: 'Hạt Việt Food',
-        logo: { '@type': 'ImageObject', url: 'https://thucphamnp.com/hatviet-logo.png' }
+        name: 'NP Food',
+        logo: { '@type': 'ImageObject', url: 'https://thucphamnp.com/logo.png' }
       },
       articleBody: getNewsContentText(news.content),
       inLanguage: 'vi-VN',

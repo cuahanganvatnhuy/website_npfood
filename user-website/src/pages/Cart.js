@@ -604,7 +604,7 @@ const Cart = ({ cartItems, onUpdateQuantity, onRemove, onClear, onSyncCart, user
       <div className="store-cart-container">
         <header className="store-cart-heading">
           <div>
-            <span className="store-cart-eyebrow">HẠT VIỆT FOOD</span>
+            <span className="store-cart-eyebrow">NP FOOD</span>
             <h1>Giỏ hàng</h1>
             <p>Kiểm tra sản phẩm và điền thông tin nhận hàng.</p>
           </div>
@@ -671,7 +671,7 @@ const Cart = ({ cartItems, onUpdateQuantity, onRemove, onClear, onSyncCart, user
                 <div className="store-checkout-auth-required">
                   <span aria-hidden="true">👤</span>
                   <h2>Đăng nhập để đặt hàng</h2>
-                  <p>Tạo tài khoản khách hàng để mua hàng và tích điểm cùng Hạt Việt Food.</p>
+                  <p>Tạo tài khoản khách hàng để mua hàng và tích điểm cùng NP Food.</p>
                   <Link to="/register" state={{ from: '/cart' }} className="store-cart-primary">Đăng ký tài khoản</Link>
                   <Link to="/login" state={{ from: '/cart' }} className="store-cart-secondary">Đã có tài khoản? Đăng nhập</Link>
                 </div>

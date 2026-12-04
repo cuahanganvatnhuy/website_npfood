@@ -41,7 +41,7 @@ const emailNotificationOptions = notificationOptions.filter(({ key }) => ['order
 const getEmailSettingsErrorMessage = (error, fallbackMessage) => {
   const errorDetails = `${error?.code || ''} ${error?.message || ''}`.toUpperCase();
   if (errorDetails.includes('PERMISSION_DENIED') || errorDetails.includes('PERMISSION DENIED')) {
-    return 'Firebase chưa cho phép lưu cài đặt. Hãy đăng nhập bằng tài khoản quản trị rồi publish database.rules.json trong Firebase Console → Realtime Database → Rules.';
+    return 'Firebase chưa cho phép lưu cài đặt. Hãy đăng nhập bằng admin@gmail.com rồi publish database.rules.json trong Firebase Console → Realtime Database → Rules.';
   }
   return error?.message || fallbackMessage;
 };

@@ -24,7 +24,7 @@ jest.mock('./services/customerAuthService', () => ({
   getCustomerProfile: jest.fn().mockResolvedValue(null)
 }));
 
-test('renders the Hạt Việt Food storefront', async () => {
+test('renders the NP Food storefront', async () => {
   render(<App />);
   expect(await screen.findByRole('heading', { name: 'Chọn điều ngon, gửi trọn yêu thương' })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /giỏ hàng/i })).toBeInTheDocument();

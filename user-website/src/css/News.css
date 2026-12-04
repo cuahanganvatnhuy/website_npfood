@@ -1,8 +1,8 @@
 /* News Page Styles */
 :root {
-  --primary-color: #f7d56f;
-  --primary-dark: #ffbf00;
-  --primary-light: #fff0bd;
+  --primary-color: #0b9f5b;
+  --primary-dark: #07834b;
+  --primary-light: #72d99c;
   --text-dark: #1a202c;
   --text-light: #718067;
   --bg-light: #fffdf6;
@@ -41,7 +41,7 @@
 .back-button {
   padding: 0.75rem 1.5rem;
   background: var(--primary-color);
-  color: #30271f;
+  color: white;
   border: none;
   border-radius: 0.5rem;
   font-weight: 400;
@@ -51,8 +51,7 @@
 }
 
 .back-button:hover {
-  background: #f7d56f;
-  color: white;
+  background: var(--primary-dark);
   transform: translateY(-2px);
 }
 
@@ -178,7 +177,7 @@
 
 .news-detail-content h2,
 .news-detail-content h3 {
-  color: #523f0c;
+  color: #28520c;
   line-height: 1.35;
 }
 
@@ -212,7 +211,7 @@
 .news-detail-content blockquote {
   padding: 0.8rem 1rem;
   border-left: 4px solid var(--primary-color);
-  background: #fbf9f5;
+  background: #f5fbf7;
 }
 
 .empty-state {

@@ -12,7 +12,7 @@
   border: 1px solid #e8ebdf;
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 12px 32px rgba(247, 213, 111, 0.08);
+  box-shadow: 0 12px 32px rgba(38, 53, 29, 0.08);
 }
 
 .store-account-page--dashboard {
@@ -36,12 +36,12 @@
   border: 1px solid #e8ebdf;
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 8px 24px rgba(247, 213, 111, 0.06);
+  box-shadow: 0 8px 24px rgba(38, 53, 29, 0.06);
 }
 
 .store-account-member-card {
   padding: 24px 22px 26px;
-  background: #f7d56f;
+  background: #ffd400;
   color: #171717;
 }
 
@@ -125,8 +125,8 @@
   flex: 0 0 38px;
   place-items: center;
   border-radius: 50%;
-  background: #f7f3e7;
-  color: #ffbf00;
+  background: #e8f7e7;
+  color: #0b9f5b;
   font-size: 1rem;
   font-weight: 600;
 }
@@ -138,7 +138,7 @@
   place-items: center;
   margin-left: auto;
   border-radius: 12px;
-  background: #f2f1ed;
+  background: #f0f2ed;
   color: #64705b;
   font-size: 0.68rem;
   font-weight: 550;
@@ -160,10 +160,10 @@
   min-height: 40px;
   align-content: center;
   padding: 0 12px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   border-radius: 8px;
   background: #fff;
-  color: #ffbf00;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
   font-size: 0.78rem;
@@ -174,7 +174,7 @@
 
 .store-account-sidebar-actions a:hover,
 .store-account-sidebar-actions button:hover:not(:disabled) {
-  background: #f7f4ed;
+  background: #f3f7ed;
 }
 
 .store-account-content {
@@ -184,7 +184,7 @@
   border: 1px solid #eceef2;
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 8px 24px rgba(247, 213, 111, 0.05);
+  box-shadow: 0 8px 24px rgba(38, 53, 29, 0.05);
 }
 
 .store-account-content-heading {
@@ -233,7 +233,7 @@
 .store-account-order-date-editor > button {
   border: 0;
   background: transparent;
-  color: #ffbf00;
+  color: #0b9f5b;
   cursor: pointer;
   font: inherit;
   font-weight: 500;
@@ -245,9 +245,9 @@
   gap: 12px;
   margin: -7px 0 16px;
   padding: 14px;
-  border: 1px solid #ebe8df;
+  border: 1px solid #e6ebdf;
   border-radius: 10px;
-  background: #fbfaf6;
+  background: #f9fbf6;
 }
 
 .store-account-order-date-editor label {
@@ -260,7 +260,7 @@
 .store-account-order-date-editor input {
   min-height: 36px;
   padding: 5px 8px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   border-radius: 6px;
   background: #fff;
   color: #424a3d;
@@ -314,17 +314,17 @@
 }
 
 .store-account-voucher-tabs button.active {
-  border-bottom-color: #ffc524;
-  color: #ffc524;
+  border-bottom-color: #ff5b24;
+  color: #ff5b24;
 }
 
 .store-account-voucher-tabs button:focus-visible {
-  outline: 2px solid #ffda76;
+  outline: 2px solid #ff9a76;
   outline-offset: -3px;
 }
 
 .store-account-eyebrow {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.7rem;
   font-weight: 650;
   letter-spacing: 0.12em;
@@ -332,7 +332,7 @@
 
 .store-account-card h1 {
   margin-top: 8px;
-  color: #ffbf00;
+  color: #07834b;
   font-size: clamp(1.7rem, 4vw, 2.2rem);
   font-weight: 650;
   line-height: 1.2;
@@ -363,7 +363,7 @@
   width: 100%;
   min-height: 42px;
   padding: 9px 11px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   border-radius: 8px;
   background: #fff;
   color: #26351d;
@@ -397,8 +397,8 @@
 }
 
 .store-account-password-input button:hover {
-  background: #f5f1e8;
-  color: #ffbf00;
+  background: #f0f5e8;
+  color: #0b9f5b;
 }
 
 .store-account-password-input svg {
@@ -407,8 +407,8 @@
 }
 
 .store-account-form input:focus {
-  border-color: #f7d56f;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #32bd76;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .store-account-divider {
@@ -442,7 +442,7 @@
   justify-content: center;
   gap: 7px;
   padding: 0 8px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   border-radius: 9px;
   background: #fff;
   color: #47543e;
@@ -454,8 +454,8 @@
 }
 
 .store-account-social-button:hover:not(:disabled) {
-  background: #faf8f4;
-  border-color: #d9d1bb;
+  background: #f8faf4;
+  border-color: #cbd9bb;
 }
 
 .store-account-social-button:disabled {
@@ -473,10 +473,10 @@
 
 .store-account-phone-button {
   min-height: 42px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   border-radius: 9px;
-  background: #faf8f4;
-  color: #ffbf00;
+  background: #f8faf4;
+  color: #07834b;
   cursor: pointer;
   font: inherit;
   font-size: 0.78rem;
@@ -484,8 +484,8 @@
 }
 
 .store-account-phone-button:hover:not(:disabled) {
-  border-color: #cbc1a7;
-  background: #f5f1e8;
+  border-color: #b8cba7;
+  background: #f0f5e8;
 }
 
 .store-account-phone-button:disabled {
@@ -495,10 +495,10 @@
 
 .store-account-phone-notice {
   padding: 10px 11px;
-  border: 1px solid #e8e3d4;
+  border: 1px solid #dfe8d4;
   border-radius: 8px;
-  background: #f9f6ef;
-  color: #ffbf00;
+  background: #f5f9ef;
+  color: #07834b;
   font-size: 0.78rem;
   line-height: 1.5;
 }
@@ -528,7 +528,7 @@
 }
 
 .store-account-password-input button:focus-visible {
-  outline: 2px solid rgba(247, 213, 111, 0.45);
+  outline: 2px solid rgba(11, 159, 91, 0.45);
   outline-offset: 1px;
 }
 
@@ -542,8 +542,8 @@
   padding: 0 14px;
   border: 0;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.84rem;
@@ -552,8 +552,8 @@
 }
 
 .store-account-primary:hover {
-  background: #f7d56f;
-  color: #30271f;
+  background: #07834b;
+  color: #fff;
 }
 
 .store-account-primary:disabled,
@@ -564,21 +564,21 @@
 
 .store-account-secondary {
   margin-top: 10px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   background: #fff;
-  color: #ffbf00;
+  color: #07834b;
 }
 
 .store-account-secondary:hover {
-  background: #f7f4ed;
+  background: #f3f7ed;
 }
 
 .store-account-error {
   padding: 10px 11px;
-  border: 1px solid #f0e9d7;
+  border: 1px solid #f0dcd7;
   border-radius: 8px;
-  background: #fffcf2;
-  color: #a18537;
+  background: #fff5f2;
+  color: #a14837;
   font-size: 0.78rem;
   line-height: 1.5;
 }
@@ -595,7 +595,7 @@
   padding: 0;
   border: 0;
   background: transparent;
-  color: #ffbf00;
+  color: #0b9f5b;
   cursor: pointer;
   font: inherit;
   font-weight: 500;
@@ -609,7 +609,7 @@
 }
 
 .store-account-switch a {
-  color: #ffbf00;
+  color: #0b9f5b;
   font-weight: 600;
   text-decoration: none;
 }
@@ -623,9 +623,9 @@
   gap: 4px;
   margin-top: 22px;
   padding: 14px;
-  border: 1px solid #ebe7dc;
+  border: 1px solid #e5ebdc;
   border-radius: 10px;
-  background: #faf8f4;
+  background: #f8faf4;
   font-size: 0.8rem;
 }
 
@@ -675,8 +675,8 @@
 
 .store-account-order-filters button:hover,
 .store-account-order-filters button.active {
-  border-color: #f7d56f;
-  color: #ffbf00;
+  border-color: #0b9f5b;
+  color: #0b9f5b;
 }
 
 .store-account-orders-message {
@@ -705,7 +705,7 @@
 }
 
 .store-account-order-heading strong {
-  color: #ffbf00;
+  color: #0b9f5b;
   font-size: 0.86rem;
 }
 
@@ -728,12 +728,12 @@
 }
 
 .store-account-order-copy:hover {
-  background: #f5f2ec;
-  color: #ffbf00;
+  background: #f1f5ec;
+  color: #0b9f5b;
 }
 
 .store-account-order-copy-feedback {
-  color: #ffbf00;
+  color: #0b9f5b;
   font-size: 0.7rem;
 }
 
@@ -751,7 +751,7 @@
   flex: 0 0 auto;
   padding: 5px 9px;
   border-radius: 20px;
-  background: #f4f3f1;
+  background: #f3f4f1;
   color: #64705b;
   font-size: 0.68rem;
   font-weight: 550;
@@ -774,8 +774,8 @@
 }
 
 .store-account-order-status--cancelled {
-  background: #fffaed;
-  color: #a18537;
+  background: #fff0ed;
+  color: #a14837;
 }
 
 .store-account-order ul {
@@ -783,8 +783,8 @@
   gap: 7px;
   margin: 13px 0;
   padding: 12px 0;
-  border-top: 1px solid #f2f0ec;
-  border-bottom: 1px solid #f2f0ec;
+  border-top: 1px solid #f0f2ec;
+  border-bottom: 1px solid #f0f2ec;
   list-style: none;
 }
 
@@ -802,7 +802,7 @@
   flex: 0 0 50px;
   place-items: center;
   border-radius: 12px;
-  background: #f5f4f0;
+  background: #f1f5f0;
   color: #6a8a56;
   font-size: 1.5rem;
 }
@@ -853,7 +853,7 @@
   gap: 7px;
   border: 0;
   background: transparent;
-  color: #ffbf00;
+  color: #0b9f5b;
   cursor: pointer;
   font: inherit;
   font-size: 0.82rem;
@@ -883,12 +883,12 @@
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: #ffbf00;
+  color: #0b9f5b;
   cursor: pointer;
 }
 
 .store-account-order-detail-title button:hover {
-  background: #f5f2ec;
+  background: #f1f5ec;
 }
 
 .store-account-order-detail-title h2 {
@@ -947,11 +947,11 @@
 }
 
 .store-account-order-cancel-reason strong {
-  color: #c8a136;
+  color: #c83d36;
 }
 
 .store-account-order-payment > p + p {
-  color: #c89c22;
+  color: #c86a22;
 }
 
 .store-account-order-payment > p.is-paid {
@@ -959,7 +959,7 @@
 }
 
 .store-account-order-payment > p.is-unpaid {
-  color: #c89c22;
+  color: #c86a22;
 }
 
 .store-account-order-products ul {
@@ -1016,13 +1016,13 @@
 
 .store-account-order-products li > strong {
   flex: 0 0 auto;
-  color: #ffbf00;
+  color: #0b9f5b;
   font-size: 0.83rem;
   font-weight: 500;
 }
 
 .store-account-order-image-error {
-  color: #a18537 !important;
+  color: #a14837 !important;
 }
 
 .store-account-order-totals > p {
@@ -1047,7 +1047,7 @@
 }
 
 .store-account-order-grand-total strong {
-  color: #ffbf00 !important;
+  color: #0b9f5b !important;
   font-size: 1rem;
   font-weight: 500 !important;
 }
@@ -1074,8 +1074,8 @@
   height: 104px;
   place-items: center;
   border-radius: 50%;
-  background: #f5f1e7;
-  color: #ffbf00;
+  background: #edf5e7;
+  color: #0b9f5b;
   font-size: 3rem;
 }
 
@@ -1124,7 +1124,7 @@
 .store-account-voucher-icon {
   display: grid;
   place-items: center;
-  background: #f3efe3;
+  background: #eaf3e3;
 }
 
 .store-account-voucher-icon img {
@@ -1177,8 +1177,8 @@
   padding: 0 8px;
   border: 0;
   border-radius: 5px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.66rem;
@@ -1193,12 +1193,12 @@
 
 .store-account-voucher-details > button:hover:not(:disabled),
 .store-account-voucher-details > a:hover {
-  background: #f7d56f;
-  color: #30271f;
+  background: #07834b;
+  color: #fff;
 }
 
 .store-account-voucher-card.is-unavailable .store-account-voucher-icon {
-  background: #f2f1ed;
+  background: #f0f2ed;
 }
 
 .store-account-voucher-card.is-unavailable .store-account-voucher-icon img {
@@ -1217,7 +1217,7 @@
 
 .store-account-voucher-notice {
   margin-top: 12px;
-  color: #ffbf00;
+  color: #0b9f5b;
   font-size: 0.78rem;
 }
 
@@ -1239,7 +1239,7 @@
 }
 
 .store-account-order-total strong {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.88rem;
 }
 
@@ -1286,7 +1286,7 @@
 }
 
 .store-account-loyalty strong {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 1rem;
 }
 
@@ -1299,7 +1299,7 @@
 }
 
 .store-account-password-form h3 {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 1rem;
   font-weight: 600;
 }
@@ -1316,7 +1316,7 @@
   width: 100%;
   min-height: 42px;
   padding: 9px 11px;
-  border: 1px solid #e5e1d6;
+  border: 1px solid #dfe5d6;
   border-radius: 8px;
   color: #26351d;
   font: inherit;
@@ -1324,8 +1324,8 @@
 }
 
 .store-account-password-form input:focus {
-  border-color: #f7d56f;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #32bd76;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .store-account-success {

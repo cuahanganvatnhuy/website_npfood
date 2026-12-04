@@ -287,7 +287,7 @@ export const claimCustomerVoucher = async (customerUid, voucherId) => {
     const claim = {
       voucherId,
       code: voucher.code,
-      name: voucher.name || 'Ưu đãi Hạt Việt Food',
+      name: voucher.name || 'Ưu đãi NP Food',
       discountType: voucher.discountType,
       discountValue: Number(voucher.discountValue) || 0,
       audienceType: voucher.audienceType || 'all',

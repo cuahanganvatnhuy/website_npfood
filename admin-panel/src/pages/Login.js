@@ -5,7 +5,7 @@ import { useAuth } from '../context/AuthContext.js';
 import '../css/AdminLogin.css';
 
 const Login = () => {
-  const [email, setEmail] = useState('adminhatviet@gmail.com');
+  const [email, setEmail] = useState('admin@gmail.com');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
@@ -56,14 +56,14 @@ const Login = () => {
     <main className="admin-login-page">
       <section className="admin-login-card">
         <div className="admin-login-brand">
-          <img className="admin-login-logo" src={`${process.env.PUBLIC_URL}/hatviet-logo.png`} alt="Hạt Việt Food" />
-          <div><strong>HẠT VIỆT FOOD</strong><small>QUẢN TRỊ CỬA HÀNG</small></div>
+          <img className="admin-login-logo" src={`${process.env.PUBLIC_URL}/npfood-logo.png`} alt="NP Food" />
+          <div><strong>NP FOOD</strong><small>QUẢN TRỊ CỬA HÀNG</small></div>
         </div>
         <h1>Đăng nhập quản trị</h1>
         <p className="admin-login-description">Đăng nhập bằng tài khoản quản trị.</p>
         {error && <div className="admin-login-error" role="alert">{error}</div>}
         <form onSubmit={handleSubmit}>
-          <label>Email<input type="email" autoComplete="username" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="adminhatviet@gmail.com" required /></label>
+          <label>Email<input type="email" autoComplete="username" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="admin@gmail.com" required /></label>
           <label>
             Mật khẩu
             <span className="admin-login-password">

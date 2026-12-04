@@ -79,7 +79,7 @@ const SeoSettings = () => {
           <div className="seo-settings-card-heading">
             <div>
               <h3>SEO trang chủ</h3>
-              <p>Thông tin này được áp dụng cho trang chủ của website Hạt Việt Food.</p>
+              <p>Thông tin này được áp dụng cho trang chủ của website NP Food.</p>
             </div>
             <span className="seo-settings-card-badge">TRANG CHỦ</span>
           </div>
@@ -127,7 +127,7 @@ const SeoSettings = () => {
               type="url"
               value={formData.shareImageUrl}
               onChange={(event) => updateField('shareImageUrl', event.target.value)}
-              placeholder="https://thucphamnp.com/hatviet-logo.png"
+              placeholder="https://thucphamnp.com/logo.png"
               disabled={loading || saving}
             />
             <small>Dùng URL ảnh công khai, tốt nhất là ảnh ngang có thương hiệu.</small>

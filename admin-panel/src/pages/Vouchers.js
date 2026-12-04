@@ -281,7 +281,7 @@ const Vouchers = () => {
             <form onSubmit={handleSave}>
               <div className="promotion-form-grid">
                 <label className="full">Tên chương trình<input value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} placeholder="Ví dụ: Ưu đãi khách mới" required /></label>
-                <label>Mã voucher<input value={form.code} onChange={(event) => setForm({ ...form, code: event.target.value.toUpperCase() })} placeholder="HATVIET10" maxLength={30} required /></label>
+                <label>Mã voucher<input value={form.code} onChange={(event) => setForm({ ...form, code: event.target.value.toUpperCase() })} placeholder="NPFOOD10" maxLength={30} required /></label>
                 <label>Loại giảm giá<select value={form.discountType} onChange={(event) => setForm({ ...form, discountType: event.target.value })}><option value="percent">Phần trăm (%)</option><option value="fixed">Số tiền cố định (₫)</option></select></label>
                 <label className="full">Đối tượng sử dụng<select value={form.audienceType} onChange={(event) => setForm({
                   ...form,

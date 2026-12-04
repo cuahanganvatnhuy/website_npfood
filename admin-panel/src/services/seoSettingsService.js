@@ -4,10 +4,10 @@ import { db } from './firebase.js';
 const SEO_SETTINGS_PATH = 'seoSettings';
 
 export const defaultSeoSettings = {
-  siteName: 'Hạt Việt Food',
-  homeTitle: 'Hạt Việt Food | Cửa hàng trực tuyến',
-  homeDescription: 'Khám phá sản phẩm và đặt hàng trực tuyến tại Hạt Việt Food.',
-  shareImageUrl: 'https://thucphamnp.com/hatviet-logo.png'
+  siteName: 'NP Food',
+  homeTitle: 'NP Food | Cửa hàng trực tuyến',
+  homeDescription: 'Khám phá sản phẩm và đặt hàng trực tuyến tại NP Food.',
+  shareImageUrl: 'https://thucphamnp.com/logo.png'
 };
 
 const normalizeSettings = (settings = {}) => ({

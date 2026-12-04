@@ -1,10 +1,10 @@
 :root {
-  --primary-color: #f7d56f;
-  --primary-dark: #f7d56f;
-  --primary-light: #fff0bd;
-  --accent-color: #f7d56f;
-  --surface-color: #fff9e8;
-  --text-color: #30271f;
+  --primary-color: #0b9f5b;
+  --primary-dark: #07834b;
+  --primary-light: #72d99c;
+  --accent-color: #32bd76;
+  --surface-color: #f5fbf7;
+  --text-color: #26351d;
 }
 
 * {

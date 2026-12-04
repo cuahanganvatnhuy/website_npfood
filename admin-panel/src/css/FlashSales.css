@@ -15,7 +15,7 @@
 
 .flash-sales-eyebrow,
 .flash-sales-step {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
@@ -23,7 +23,7 @@
 
 .flash-sales-heading h2 {
   margin-top: 6px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
 }
 
@@ -43,7 +43,7 @@
   border: 1px solid #e8eddc;
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 5px 16px rgba(135, 116, 37, 0.06);
+  box-shadow: 0 5px 16px rgba(7, 131, 75, 0.06);
 }
 
 .flash-sales-summary span {
@@ -52,7 +52,7 @@
 }
 
 .flash-sales-summary strong {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 1.45rem;
 }
 
@@ -99,13 +99,13 @@
 
 .flash-sales-add-button,
 .flash-sales-save {
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
 }
 
 .flash-sales-add-button:hover,
 .flash-sales-save:hover:not(:disabled) {
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .flash-sales-add-button span {
@@ -179,7 +179,7 @@
   gap: 14px;
   padding: 12px 14px;
   border-bottom: 1px solid #edf0e8;
-  background: #f9f8f5;
+  background: #f8faf4;
 }
 
 .flash-sales-picker-heading > div {
@@ -229,7 +229,7 @@
 
 .flash-sales-product-option > input,
 .flash-sales-active input {
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
 }
 
 .flash-sales-product-icon,
@@ -240,7 +240,7 @@
   flex: 0 0 38px;
   place-items: center;
   border-radius: 10px;
-  background: #f6f2e9;
+  background: #e8f7ef;
 }
 
 .flash-sales-product-image {
@@ -303,10 +303,10 @@
 
 .flash-sales-error {
   padding: 11px 13px;
-  border: 1px solid #f1eed2;
+  border: 1px solid #f1d7d2;
   border-radius: 9px;
-  background: #fffef2;
-  color: #ada044;
+  background: #fff4f2;
+  color: #ad5144;
   font-size: 0.86rem;
 }
 
@@ -357,7 +357,7 @@
 }
 
 .flash-sales-price-discount {
-  color: #b4a031;
+  color: #b43e31;
   font-size: 0.82rem;
   font-weight: 500;
   text-align: right;
@@ -365,7 +365,7 @@
 
 .flash-sales-price-row.missing {
   grid-template-columns: 1fr;
-  color: #ada044;
+  color: #ad5144;
   font-size: 0.84rem;
 }
 
@@ -469,8 +469,8 @@
 }
 
 .flash-sales-status.is-running {
-  background: #f3efe4;
-  color: #6c5812;
+  background: #eaf5e2;
+  color: #356c12;
 }
 
 .flash-sales-status.is-upcoming {
@@ -520,7 +520,7 @@
 .flash-sales-action.copy {
   border-color: #dce9e1;
   background: #f3f8f4;
-  color: #716128;
+  color: #28714d;
 }
 
 .flash-sales-action.copy:hover {
@@ -528,9 +528,9 @@
 }
 
 .flash-sales-action.edit {
-  border-color: #e7e1d2;
-  background: #f6f3ec;
-  color: #6c5812;
+  border-color: #dce9d0;
+  background: #f1f7eb;
+  color: #356c12;
 }
 
 .flash-sales-action.toggle {
@@ -540,9 +540,9 @@
 }
 
 .flash-sales-action.delete {
-  border-color: #f1eed2;
-  background: #fffef2;
-  color: #ada044;
+  border-color: #f1d7d2;
+  background: #fff4f2;
+  color: #ad5144;
 }
 
 @media (max-width: 700px) {

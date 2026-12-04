@@ -1,6 +1,6 @@
 .marketplace-channels-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .marketplace-channels-page {
@@ -20,14 +20,14 @@
 .marketplace-channels-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
 }
 
 .marketplace-channels-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 550;
   line-height: 1.2;
@@ -48,8 +48,8 @@
   padding: 0 16px;
   border: 0;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.86rem;
@@ -60,7 +60,7 @@
 
 .marketplace-channels-add:hover {
   transform: translateY(-1px);
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .marketplace-channels-add > span {
@@ -86,13 +86,13 @@
   flex: 0 0 38px;
   place-items: center;
   border-radius: 11px;
-  background: #f6f2e9;
+  background: #e8f7ef;
   font-size: 1.1rem;
 }
 
 .marketplace-channels-summary-icon.active {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
   font-size: 0.95rem;
   font-weight: 600;
 }
@@ -108,7 +108,7 @@
 }
 
 .marketplace-channels-summary strong {
-  color: #5b4c16;
+  color: #315b16;
   font-size: 1.08rem;
   line-height: 1;
 }
@@ -150,8 +150,8 @@
   flex: 0 0 42px;
   place-items: center;
   border-radius: 12px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 1rem;
   font-weight: 600;
 }
@@ -178,8 +178,8 @@
 .marketplace-channel-status {
   padding: 4px 8px;
   border-radius: 20px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
   font-size: 0.67rem;
   font-weight: 550;
 }
@@ -192,7 +192,7 @@
 .marketplace-channel-info > a {
   display: block;
   overflow: hidden;
-  color: #7a6a34;
+  color: #557a34;
   font-size: 0.82rem;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -231,12 +231,12 @@
 }
 
 .marketplace-channel-actions button.delete {
-  border-color: #f0eed2;
-  color: #a69d3d;
+  border-color: #f0d7d2;
+  color: #a64e3d;
 }
 
 .marketplace-channel-actions button.delete:hover {
-  background: #fffef1;
+  background: #fff4f1;
 }
 
 .marketplace-channels-state {
@@ -258,7 +258,7 @@
 }
 
 .marketplace-channels-state h3 {
-  color: #5b4c16;
+  color: #315b16;
 }
 
 .marketplace-channels-state p {
@@ -267,15 +267,15 @@
 }
 
 .marketplace-channels-state.error strong {
-  color: #9c9138;
+  color: #9c4638;
 }
 
 .marketplace-channels-state.error button {
   padding: 8px 13px;
   border: 0;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-weight: 500;
@@ -310,7 +310,7 @@
 }
 
 .marketplace-channel-modal-header h3 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 1.15rem;
 }
 
@@ -319,7 +319,7 @@
   height: 34px;
   border: 0;
   border-radius: 8px;
-  background: #f6f2e9;
+  background: #e8f7ef;
   color: #516346;
   cursor: pointer;
   font-size: 1.4rem;
@@ -350,8 +350,8 @@
 }
 
 .marketplace-channel-form input:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .marketplace-channel-checkbox {
@@ -367,11 +367,11 @@
 .marketplace-channel-checkbox input {
   width: 16px;
   height: 16px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
 }
 
 .marketplace-channel-form-error {
-  color: #a69d3d;
+  color: #a64e3d;
   font-size: 0.82rem;
 }
 
@@ -384,13 +384,13 @@
 }
 
 .marketplace-channel-form-actions button.save {
-  border-color: #f7d56f;
-  background: #f7d56f;
-  color: #3a2a19;
+  border-color: #0b9f5b;
+  background: #0b9f5b;
+  color: #fff;
 }
 
 .marketplace-channel-form-actions button.save:hover:not(:disabled) {
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .marketplace-channel-form-actions button:disabled {

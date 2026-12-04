@@ -28,7 +28,7 @@ const AdminGuard = () => {
     return (
       <div className="admin-auth-denied">
         <h1>Không thể truy cập</h1>
-        <p>Hãy đăng nhập bằng tài khoản quản trị đã được cấp quyền.</p>
+        <p>Hãy đăng nhập bằng tài khoản admin@gmail.com.</p>
         <button type="button" onClick={logout}>Đăng xuất</button>
       </div>
     );

@@ -457,7 +457,7 @@ const ContactMessages = () => {
                       {selectedMessage.email && (
                         <a
                           className="contact-message-reply"
-                          href={`mailto:${selectedMessage.email}?subject=${encodeURIComponent('Phản hồi tin nhắn từ Hạt Việt Food')}&body=${encodeURIComponent(`Xin chào ${selectedMessage.name || 'bạn'},\n\nCảm ơn bạn đã liên hệ với Hạt Việt Food.`)}`}
+                          href={`mailto:${selectedMessage.email}?subject=${encodeURIComponent('Phản hồi tin nhắn từ NP Food')}&body=${encodeURIComponent(`Xin chào ${selectedMessage.name || 'bạn'},\n\nCảm ơn bạn đã liên hệ với NP Food.`)}`}
                         >
                           Trả lời qua email
                         </a>
@@ -575,7 +575,7 @@ const ContactMessages = () => {
                 <div className="customer-chat-conversation-messages" aria-live="polite">
                   {selectedChat.messages.map((message) => (
                     <div className={`customer-chat-admin-message ${message.sender === 'shop' ? 'shop' : 'customer'}`} key={message.id}>
-                      <span>{message.sender === 'shop' ? 'Hạt Việt Food' : selectedChat.name}</span>
+                      <span>{message.sender === 'shop' ? 'NP Food' : selectedChat.name}</span>
                       {message.product && (
                         <div className="customer-chat-admin-product">
                           {message.product.imageUrl ? (
@@ -757,7 +757,7 @@ const ContactMessages = () => {
                         <p className="customer-chat-detail-state">Khách hàng chưa có voucher.</p>
                       ) : selectedCustomerVouchers.map((voucher) => (
                         <article className="customer-chat-voucher-card" key={voucher.id}>
-                          <strong>{voucher.name || 'Voucher Hạt Việt Food'}</strong>
+                          <strong>{voucher.name || 'Voucher NP Food'}</strong>
                           <span>{voucher.code || voucher.id}</span>
                           <small>{voucher.status === 'redeemed' ? 'Đã sử dụng' : 'Có thể sử dụng'}</small>
                         </article>

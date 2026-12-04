@@ -277,9 +277,9 @@ const SidebarLayout = () => {
       <aside className="sidebar">
         <div className="sidebar-header">
           <div className="logo">
-            <img src="/logo192.png" alt="Hạt Việt Food" className="logo-icon" />
+            <img src="/npfood-logo.png" alt="NP Food" className="logo-icon" />
             <span className="logo-text">
-              <strong>HẠT VIỆT FOOD</strong>
+              <strong>NP FOOD</strong>
               <small>QUẢN TRỊ CỬA HÀNG</small>
             </span>
           </div>

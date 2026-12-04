@@ -103,7 +103,7 @@ const replaceMetaTag = (html, attribute, name, content) => {
 const buildProductHtml = (template, product, id, images) => {
   const pathSegment = getProductPathSegment(product, id);
   const url = `${siteUrl}/products/${pathSegment}`;
-  const title = String(product.metaTitle || `${product.name} | Hạt Việt Food`).slice(0, 70);
+  const title = String(product.metaTitle || `${product.name} | NP Food`).slice(0, 70);
   const description = toPlainText(product.metaDescription || product.description).slice(0, 160);
   const price = Number(product.price);
 
@@ -134,7 +134,7 @@ const buildProductHtml = (template, product, id, images) => {
     url,
     ...(images.length > 0 ? { image: images } : {}),
     ...(product.sku ? { sku: String(product.sku) } : {}),
-    brand: { '@type': 'Brand', name: 'Hạt Việt Food' },
+    brand: { '@type': 'Brand', name: 'NP Food' },
     ...(product.isPurchasable !== false && Number.isFinite(price) && price > 0 ? {
       offers: {
         '@type': 'Offer',
@@ -155,7 +155,7 @@ const buildProductHtml = (template, product, id, images) => {
 const buildNewsHtml = (template, news, id, images) => {
   const pathSegment = getNewsPathSegment(news, id);
   const url = `${siteUrl}/news/${pathSegment}`;
-  const title = String(news.metaTitle || `${news.title} | Hạt Việt Food`).slice(0, 70);
+  const title = String(news.metaTitle || `${news.title} | NP Food`).slice(0, 70);
   const description = toPlainText(news.metaDescription || news.summary || news.content).slice(0, 160);
   let html = template.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
   html = replaceMetaTag(html, 'name', 'description', description);
@@ -184,11 +184,11 @@ const buildNewsHtml = (template, news, id, images) => {
     ...(images.length > 0 ? { image: images } : {}),
     datePublished: news.createdAt || undefined,
     dateModified: news.updatedAt || news.createdAt || undefined,
-    author: { '@type': 'Person', name: news.author || 'Hạt Việt Food' },
+    author: { '@type': 'Person', name: news.author || 'NP Food' },
     publisher: {
       '@type': 'Organization',
-      name: 'Hạt Việt Food',
-      logo: { '@type': 'ImageObject', url: `${siteUrl}/hatviet-logo.png` }
+      name: 'NP Food',
+      logo: { '@type': 'ImageObject', url: `${siteUrl}/logo.png` }
     },
     articleBody: toPlainText(news.content),
     inLanguage: 'vi-VN',

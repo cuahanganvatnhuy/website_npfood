@@ -126,7 +126,6 @@ const Home = ({ addToCart, user }) => {
   }, [products, categories]);
 
   const currentBannerData = banners[currentBanner];
-  const heroTitle = currentBannerData?.title || 'Chọn điều ngon, gửi trọn yêu thương';
   const featuredProducts = products.slice(0, 8);
   const categoryProductGroups = useMemo(() => usedCategories
     .map((category) => ({
@@ -210,16 +209,10 @@ const Home = ({ addToCart, user }) => {
         <div className="store-hero-shade" />
         <div className="store-home-container store-hero-content">
           <div className="store-hero-brand">
-            <img src="/hatviet-logo.png" alt="Hạt Việt Food" />
-            <span className="store-hero-kicker">DINH DƯỠNG TRỌN VẸN · HẠT VIỆT FOOD</span>
+            <img src="/logo.png" alt="NP Food" />
+            <span className="store-hero-kicker">DINH DƯỠNG TRỌN VẸN · NP FOOD</span>
           </div>
-          <h1>
-            {heroTitle === 'Chọn điều ngon, gửi trọn yêu thương' ? (
-              <>
-                Chọn điều ngon,<br /> gửi trọn yêu thương
-              </>
-            ) : heroTitle}
-          </h1>
+          <h1>{currentBannerData?.title || 'Chọn điều ngon, gửi trọn yêu thương'}</h1>
           <p>{currentBannerData?.description || 'Khám phá những sản phẩm được cửa hàng tuyển chọn cho bữa ăn thêm trọn vị.'}</p>
           <div className="store-hero-actions">
             <button type="button" className="store-primary-button" onClick={() => navigate('/products')}>Khám phá sản phẩm</button>
@@ -280,7 +273,7 @@ const Home = ({ addToCart, user }) => {
                         ? `Giảm ${Number(voucher.discountValue) || 0}%`
                         : `Giảm ${Number(voucher.discountValue || 0).toLocaleString('vi-VN')}₫`}
                     </strong>
-                    <span className="store-home-voucher-name">{voucher.name || 'Ưu đãi Hạt Việt Food'}</span>
+                    <span className="store-home-voucher-name">{voucher.name || 'Ưu đãi NP Food'}</span>
                     <code>{voucher.code}</code>
                   </div>
                   {claimedVoucherIds.has(voucher.id) ? (
@@ -467,7 +460,7 @@ const Home = ({ addToCart, user }) => {
         <section className="store-home-section store-news-section">
           <div className="store-home-container">
             <div className="store-section-heading">
-              <div><span className="store-section-kicker">TỪ HẠT VIỆT FOOD</span><h2>Tin mới từ cửa hàng</h2></div>
+              <div><span className="store-section-kicker">TỪ NP FOOD</span><h2>Tin mới từ cửa hàng</h2></div>
               <Link to="/news" className="store-text-link">Xem tất cả tin <span>→</span></Link>
             </div>
             <div className="store-home-news-grid">
@@ -484,7 +477,7 @@ const Home = ({ addToCart, user }) => {
 
       <section className="store-home-cta">
         <div className="store-home-container">
-          <div><span className="store-section-kicker">CẦN CHÚNG TÔI HỖ TRỢ?</span><h2>Hạt Việt Food luôn sẵn lòng lắng nghe</h2><p>Liên hệ để được tư vấn thêm về sản phẩm và đơn hàng của bạn.</p></div>
+          <div><span className="store-section-kicker">CẦN CHÚNG TÔI HỖ TRỢ?</span><h2>NP Food luôn sẵn lòng lắng nghe</h2><p>Liên hệ để được tư vấn thêm về sản phẩm và đơn hàng của bạn.</p></div>
           <Link to="/contact" className="store-primary-button">Liên hệ cửa hàng <span>→</span></Link>
         </div>
       </section>

@@ -1,15 +1,14 @@
 .contact-page {
-  --contact-yellow: #f7d56f;
-  --contact-yellow-hover: #e8c35f;
-  --contact-yellow-text: #ffbf00;
+  --contact-green: #07834b;
+  --contact-green-bright: #0b9f5b;
   --contact-text: #253528;
   --contact-muted: #687568;
-  --contact-border: #e9e6de;
+  --contact-border: #e3eadd;
   min-height: 70vh;
   padding: clamp(32px, 5vw, 68px) 20px;
   background:
-    radial-gradient(ellipse at 8% 0%, rgba(255, 212, 0, 0.12), transparent 34rem),
-    #f9f7f3;
+    radial-gradient(ellipse at 8% 0%, rgba(11, 159, 91, 0.08), transparent 34rem),
+    #f7f9f3;
 }
 
 .contact-page .container {
@@ -25,15 +24,19 @@
   gap: clamp(16px, 3vw, 30px);
   margin-bottom: 30px;
   padding: 0 0 26px;
-  border-bottom: 2px solid rgba(255, 212, 0, 0.42);
+  border-bottom: 2px solid rgba(11, 159, 91, 0.22);
 }
 
 .contact-brand > img {
   display: block;
-  width: clamp(200px, 26vw, 300px);
-  height: auto;
+  width: clamp(100px, 15vw, 160px);
+  height: clamp(100px, 15vw, 160px);
   flex: 0 0 auto;
-  object-fit: contain;
+  border: 3px solid #e8c546;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(38, 53, 29, 0.12);
+  object-fit: cover;
 }
 
 .contact-brand-copy {
@@ -42,7 +45,7 @@
 }
 
 .contact-brand-copy strong {
-  color: var(--contact-yellow-text);
+  color: var(--contact-green);
   font-size: clamp(2.4rem, 6vw, 4.5rem);
   font-weight: 800;
   letter-spacing: 0.035em;
@@ -89,7 +92,7 @@
   border: 1px solid var(--contact-border);
   border-radius: 20px;
   background: #fff;
-  box-shadow: 0 14px 36px rgba(255, 212, 0, 0.12);
+  box-shadow: 0 14px 36px rgba(38, 53, 29, 0.07);
 }
 
 .contact-info h2,
@@ -124,7 +127,7 @@
 
 .contact-item-link:hover {
   transform: translateX(3px);
-  color: var(--contact-yellow-text);
+  color: var(--contact-green);
 }
 
 .contact-icon {
@@ -134,7 +137,7 @@
   flex: 0 0 42px;
   place-items: center;
   border-radius: 13px;
-  background: #f7f4eb;
+  background: #eef7eb;
   font-size: 1.2rem;
 }
 
@@ -151,7 +154,7 @@
   gap: 10px;
   margin-top: 8px;
   padding-top: 20px;
-  border-top: 1px solid #eee5cc;
+  border-top: 1px solid #edf0e8;
 }
 
 .social-link {
@@ -173,7 +176,7 @@
 
 .social-link:hover {
   transform: translateY(-2px);
-  box-shadow: 0 7px 16px rgba(255, 212, 0, 0.16);
+  box-shadow: 0 7px 16px rgba(38, 53, 29, 0.09);
 }
 
 .social-brand-icon {
@@ -207,7 +210,7 @@
   border: 1px solid #ccebd6;
   border-radius: 12px;
   background: #effaf2;
-  color: var(--contact-yellow-text);
+  color: var(--contact-green);
   font-weight: 600;
   line-height: 1.5;
 }
@@ -235,9 +238,9 @@
   min-width: 0;
   box-sizing: border-box;
   padding: 12px 14px;
-  border: 1px solid #e8dfc7;
+  border: 1px solid #dfe6da;
   border-radius: 11px;
-  background: #fdfcfb;
+  background: #fcfdfb;
   color: var(--contact-text);
   font: inherit;
   font-size: 0.96rem;
@@ -257,9 +260,9 @@
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: #f7d56f;
+  border-color: #32bd76;
   background: #fff;
-  box-shadow: 0 0 0 4px rgba(255, 212, 0, 0.28);
+  box-shadow: 0 0 0 4px rgba(11, 159, 91, 0.1);
 }
 
 .submit-button {
@@ -267,8 +270,8 @@
   padding: 12px 20px;
   border: 0;
   border-radius: 12px;
-  background: var(--contact-yellow);
-  color: #30271f;
+  background: linear-gradient(135deg, var(--contact-green-bright), var(--contact-green));
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.98rem;
@@ -278,9 +281,7 @@
 
 .submit-button:hover:not(:disabled) {
   transform: translateY(-1px);
-  background: var(--contact-yellow-hover);
-  color: #30271f;
-  box-shadow: 0 8px 18px rgba(255, 212, 0, 0.24);
+  box-shadow: 0 8px 18px rgba(7, 131, 75, 0.2);
 }
 
 .submit-button:disabled {
@@ -292,7 +293,7 @@
 .contact-page button:focus-visible,
 .contact-page input:focus-visible,
 .contact-page textarea:focus-visible {
-  outline: 3px solid rgba(255, 212, 0, 0.62);
+  outline: 3px solid rgba(11, 159, 91, 0.3);
   outline-offset: 3px;
 }
 
@@ -303,15 +304,15 @@
   }
 
   .contact-brand {
-    flex-direction: column;
     gap: 14px;
     margin-bottom: 24px;
     padding-bottom: 20px;
   }
 
   .contact-brand > img {
-    width: clamp(180px, 56vw, 260px);
-    height: auto;
+    width: clamp(82px, 24vw, 120px);
+    height: clamp(82px, 24vw, 120px);
+    border-width: 2px;
   }
 
   .contact-brand-copy strong {

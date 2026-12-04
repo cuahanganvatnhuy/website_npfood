@@ -4,7 +4,7 @@
   top: 0;
   border-bottom: 1px solid #e8ebdf;
   background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 3px 14px rgba(247, 213, 111, 0.06);
+  box-shadow: 0 3px 14px rgba(38, 53, 29, 0.06);
   backdrop-filter: blur(12px);
   transition: transform 420ms ease-in-out;
   will-change: transform;
@@ -30,14 +30,15 @@
   min-width: 180px;
   align-items: center;
   gap: 10px;
-  color: #ffbf00;
+  color: #07834b;
   text-decoration: none;
 }
 
 .store-nav-logo {
   display: block;
-  width: 128px;
-  height: 58px;
+  width: 66px;
+  height: 66px;
+  border-radius: 12px;
   object-fit: contain;
 }
 
@@ -47,14 +48,14 @@
 }
 
 .store-nav-brand strong {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.07em;
 }
 
 .store-nav-brand small {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.55rem;
   font-weight: 600;
   letter-spacing: 0.075em;
@@ -82,10 +83,10 @@
   justify-content: center;
   gap: 6px;
   padding: 0 11px;
-  border: 1px solid #f7d56f;
+  border: 1px solid #0b9f5b;
   border-radius: 9px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.76rem;
@@ -96,8 +97,8 @@
 
 .store-nav-chat:hover,
 .store-nav-chat[aria-expanded="true"] {
-  border-color: #f7d56f;
-  background: #f7d56f;
+  border-color: #07834b;
+  background: #07834b;
 }
 
 .store-nav-menu li {
@@ -133,8 +134,8 @@
 
 .store-nav-link:hover,
 .store-nav-link.active {
-  background: #f5f1e8;
-  color: #ffbf00;
+  background: #f0f5e8;
+  color: #0b9f5b;
 }
 
 .store-nav-cart {
@@ -145,7 +146,7 @@
   flex: 0 0 30px;
   align-items: center;
   justify-content: center;
-  color: #ffbf00;
+  color: #07834b;
   font-size: 1rem;
   font-weight: 550;
   text-decoration: none;
@@ -205,7 +206,7 @@
 
 .store-nav-marketplace:hover,
 .store-nav-marketplace[aria-expanded="true"] {
-  color: #ffbf00;
+  color: #0b9f5b;
 }
 
 .store-nav-marketplace > span {
@@ -221,10 +222,10 @@
   max-height: min(60vh, 360px);
   overflow: auto;
   padding: 6px;
-  border: 1px solid #eae7df;
+  border: 1px solid #e6eadf;
   border-radius: 12px;
   background: #fff;
-  box-shadow: 0 12px 30px rgba(247, 213, 111, 0.16);
+  box-shadow: 0 12px 30px rgba(38, 53, 29, 0.16);
   list-style: none;
 }
 
@@ -243,8 +244,8 @@
 }
 
 .store-nav-desktop-marketplace-menu li a:hover {
-  background: #f5f1e8;
-  color: #ffbf00;
+  background: #f0f5e8;
+  color: #07834b;
 }
 
 .store-nav-marketplace-empty {
@@ -258,21 +259,21 @@
 }
 
 .store-nav-register {
-  color: #ffbf00;
+  color: #0b9f5b;
 }
 
 .store-nav-register:hover,
 .store-nav-register.active {
-  color: #ffbf00;
+  color: #07834b;
 }
 
 .store-nav-login {
-  color: #ffbf00;
+  color: #07834b;
 }
 
 .store-nav-login:hover,
 .store-nav-login.active {
-  color: #ffbf00;
+  color: #07834b;
 }
 
 .store-nav-search-row {
@@ -287,16 +288,16 @@
   align-items: center;
   gap: 11px;
   padding-left: 14px;
-  border: 1px solid #e7e3d9;
+  border: 1px solid #e1e7d9;
   border-radius: 8px;
-  background: #faf9f6;
+  background: #f8faf6;
   color: #718067;
   transition: border-color 130ms ease, box-shadow 130ms ease;
 }
 
 .store-nav-search:focus-within {
-  border-color: #f7d56f;
-  box-shadow: 0 0 0 3px rgba(247, 213, 111, 0.1);
+  border-color: #32bd76;
+  box-shadow: 0 0 0 3px rgba(11, 159, 91, 0.1);
 }
 
 .store-nav-search input {
@@ -321,8 +322,8 @@
   padding: 0 20px;
   border: 0;
   border-radius: 0 7px 7px 0;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.84rem;
@@ -331,9 +332,7 @@
 }
 
 .store-nav-search button:hover {
-  background: #f7d56f;
-
-  color: #30271f;
+  background: #07834b;
 }
 
 .store-nav-voucher:hover,
@@ -343,7 +342,7 @@
 
 .store-nav-cart:hover,
 .store-nav-cart.active {
-  color: #ffbf00;
+  color: #07834b;
 }
 
 .store-nav-cart > span:first-child {
@@ -361,8 +360,8 @@
   padding: 0 5px;
   border: 2px solid #fff;
   border-radius: 20px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   font-size: 0.63rem;
   font-weight: 650;
 }
@@ -372,10 +371,10 @@
   width: 40px;
   height: 40px;
   place-items: center;
-  border: 1px solid #e7e3d9;
+  border: 1px solid #e1e7d9;
   border-radius: 9px;
   background: #fff;
-  color: #ffbf00;
+  color: #07834b;
   cursor: pointer;
   font-size: 1.15rem;
 }
@@ -439,7 +438,7 @@
     height: 100%;
     padding: 0;
     border: 0;
-    background: rgba(247, 213, 111, 0.36);
+    background: rgba(24, 35, 21, 0.36);
     cursor: pointer;
   }
 
@@ -460,8 +459,8 @@
   }
 
   .store-nav-logo {
-    width: 112px;
-    height: 51px;
+    width: 56px;
+    height: 56px;
   }
 
   .store-nav-toggle {
@@ -479,7 +478,7 @@
     padding: 12px 14px 15px;
     border-bottom: 1px solid #e8ebdf;
     background: #fff;
-    box-shadow: 0 12px 18px rgba(247, 213, 111, 0.10);
+    box-shadow: 0 12px 18px rgba(38, 53, 29, 0.10);
     opacity: 0;
     pointer-events: none;
     transform: translateY(-7px);
@@ -503,7 +502,7 @@
     display: flex;
     gap: 8px;
     padding-top: 8px;
-    border-top: 1px solid #f0eee8;
+    border-top: 1px solid #edf0e8;
   }
 
   .store-nav-mobile-marketplace {
@@ -531,8 +530,8 @@
 
   .store-nav-mobile-marketplace-trigger:hover,
   .store-nav-mobile-marketplace-trigger[aria-expanded="true"] {
-    background: #f5f1e8;
-    color: #ffbf00;
+    background: #f0f5e8;
+    color: #07834b;
   }
 
   .store-nav-mobile-marketplace-menu {
@@ -540,7 +539,7 @@
     gap: 2px;
     margin: 3px 0 5px;
     padding: 5px 0 5px 12px;
-    border-left: 2px solid #ede8dc;
+    border-left: 2px solid #e7eddc;
     list-style: none;
   }
 
@@ -559,8 +558,8 @@
   }
 
   .store-nav-mobile-marketplace-menu li a:hover {
-    background: #f7f5f1;
-    color: #ffbf00;
+    background: #f5f7f1;
+    color: #07834b;
   }
 
   .store-nav-mobile-marketplace-menu .store-nav-marketplace-empty {
@@ -596,8 +595,8 @@
   }
 
   .store-nav-logo {
-    width: 82px;
-    height: 38px;
+    width: 42px;
+    height: 42px;
   }
 
   .store-nav-brand strong {

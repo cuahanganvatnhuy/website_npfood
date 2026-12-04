@@ -1,13 +1,13 @@
 :root {
-  --primary-color: #f7d56f;
-  --primary-dark: #f7d56f;
-  --primary-light: #fff0bd;
-  --accent-color: #f7d56f;
+  --primary-color: #0b9f5b;
+  --primary-dark: #07834b;
+  --primary-light: #72d99c;
+  --accent-color: #32bd76;
 }
 
 .orders-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .orders-page {
@@ -27,14 +27,14 @@
 .orders-eyebrow {
   display: inline-block;
   margin-bottom: 7px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.11em;
 }
 
 .orders-page-heading h2 {
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 550;
   line-height: 1.2;
@@ -57,7 +57,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 9px;
   background: #fff;
-  color: #67561d;
+  color: #3c671d;
   cursor: pointer;
   font: inherit;
   font-size: 0.86rem;
@@ -66,7 +66,7 @@
 }
 
 .orders-refresh-button span {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 1.1rem;
 }
 
@@ -74,7 +74,7 @@
 .orders-retry-button:hover {
   transform: translateY(-1px);
   border-color: #a9c691;
-  background: #f9f8f3;
+  background: #f7faF2;
 }
 
 .orders-refresh-button:disabled {
@@ -98,7 +98,7 @@
   border: 1px solid #e8eddc;
   border-radius: 13px;
   background: #fff;
-  box-shadow: 0 4px 14px rgba(135, 116, 37, 0.045);
+  box-shadow: 0 4px 14px rgba(7, 131, 75, 0.045);
   cursor: pointer;
   font: inherit;
   text-align: left;
@@ -107,12 +107,12 @@
 
 .order-stat-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 18px rgba(135, 116, 37, 0.09);
+  box-shadow: 0 8px 18px rgba(7, 131, 75, 0.09);
 }
 
 .order-stat-card.selected {
-  border-color: #a3904c;
-  box-shadow: 0 0 0 3px rgba(247, 213, 111, 0.09);
+  border-color: #76a34c;
+  box-shadow: 0 0 0 3px rgba(11, 159, 91, 0.09);
 }
 
 .order-stat-icon {
@@ -127,8 +127,8 @@
 }
 
 .order-stat-icon.all {
-  background: #f6f2e9;
-  color: #6c5812;
+  background: #e8f7ef;
+  color: #356c12;
 }
 
 .order-stat-icon.pending {
@@ -137,8 +137,8 @@
 }
 
 .order-stat-icon.processing {
-  background: #f3efe6;
-  color: #7a6827;
+  background: #eff4e5;
+  color: #507a27;
 }
 
 .order-stat-icon.shipped {
@@ -147,13 +147,13 @@
 }
 
 .order-stat-icon.delivered {
-  background: #f4f1e9;
-  color: #7b6c35;
+  background: #eaf5e8;
+  color: #357b3c;
 }
 
 .order-stat-icon.cancelled {
-  background: #fffeed;
-  color: #b3a547;
+  background: #fff0ed;
+  color: #b35447;
 }
 
 .order-stat-card > span:last-child {
@@ -237,8 +237,8 @@
 
 .orders-search:focus,
 .orders-filter:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
   background: #fff;
 }
 
@@ -283,9 +283,9 @@
 
 .orders-pagination-controls button:hover:not(:disabled),
 .orders-pagination-controls button.active {
-  border-color: #f7d56f;
-  background: #f7d56f;
-  color: #3a2a19;
+  border-color: #0b9f5b;
+  background: #0b9f5b;
+  color: #fff;
 }
 
 .orders-pagination-controls button:disabled {
@@ -364,13 +364,13 @@
 }
 
 .order-payment-badge.paid {
-  background: #f4f0e6;
-  color: #f7d56f;
+  background: #e4f6eb;
+  color: #07834b;
 }
 
 .order-payment-badge.cash {
-  background: #f3efe6;
-  color: #7a6827;
+  background: #eff4e5;
+  color: #507a27;
 }
 
 .orders-table th:last-child,
@@ -383,7 +383,7 @@
   display: inline-block;
   max-width: 150px;
   overflow: hidden;
-  color: #6c5812;
+  color: #356c12;
   font-size: 0.84rem;
   font-weight: 600;
   text-overflow: ellipsis;
@@ -469,8 +469,8 @@
 }
 
 .order-status-badge.processing {
-  background: #f6f2e9;
-  color: #7b6a2b;
+  background: #e8f7ef;
+  color: #527b2b;
 }
 
 .order-status-badge.shipped {
@@ -479,13 +479,13 @@
 }
 
 .order-status-badge.delivered {
-  background: #f4f1e9;
-  color: #7b6c35;
+  background: #eaf5e8;
+  color: #357b3c;
 }
 
 .order-status-badge.cancelled {
-  background: #fffeed;
-  color: #ada044;
+  background: #fff0ed;
+  color: #ad5144;
 }
 
 .order-status-select {
@@ -502,8 +502,8 @@
 }
 
 .order-status-select:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .order-status-select:disabled {
@@ -518,16 +518,16 @@
   place-items: center;
   border: 1px solid #dfe8d5;
   border-radius: 10px;
-  background: #f9f8f3;
-  color: #f7d56f;
+  background: #f7faf2;
+  color: #0b9f5b;
   cursor: pointer;
   transition: background 140ms ease, border-color 140ms ease, transform 140ms ease;
 }
 
 .order-view-button:hover {
   transform: translateY(-1px);
-  border-color: #cabfa2;
-  background: #f3f0e6;
+  border-color: #b7ce9e;
+  background: #edf5e4;
 }
 
 .order-view-button svg {
@@ -560,7 +560,7 @@
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 20px;
   background: #fff;
-  box-shadow: 0 24px 70px rgba(32, 28, 14, 0.26);
+  box-shadow: 0 24px 70px rgba(20, 32, 14, 0.26);
 }
 
 .order-detail-close {
@@ -582,7 +582,7 @@
 }
 
 .order-detail-close:hover {
-  background: #f6f5f0;
+  background: #f4f7ef;
 }
 
 .order-detail-header {
@@ -597,7 +597,7 @@
 
 .order-detail-header h3 {
   margin-top: 6px;
-  color: #3d351a;
+  color: #263d1a;
   font-size: 1.35rem;
   font-weight: 600;
 }
@@ -678,7 +678,7 @@
 }
 
 .order-detail-product > strong {
-  color: #f7d56f;
+  color: #0b9f5b;
   white-space: nowrap;
 }
 
@@ -713,7 +713,7 @@
 }
 
 .order-detail-payment .order-payment-status.paid {
-  color: #f7d56f;
+  color: #07834b;
 }
 
 .order-payment-confirm-button {
@@ -724,8 +724,8 @@
   padding: 0 9px;
   border: 0;
   border-radius: 7px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.68rem;
@@ -734,7 +734,7 @@
 }
 
 .order-payment-confirm-button:hover:not(:disabled) {
-  background: #e8c35f;
+  background: #07834b;
 }
 
 .order-payment-confirm-button:disabled {
@@ -749,7 +749,7 @@
 }
 
 .order-detail-total strong {
-  color: #f7d56f;
+  color: #0b9f5b;
   font-size: 1.25rem;
   font-weight: 650;
   white-space: nowrap;
@@ -773,7 +773,7 @@
   margin-bottom: 3px;
   place-items: center;
   border-radius: 16px;
-  background: #f6f2e9;
+  background: #e8f7ef;
   font-size: 1.6rem;
 }
 
@@ -789,7 +789,7 @@
 }
 
 .orders-error strong {
-  color: #9c8d3d;
+  color: #9c463d;
 }
 
 .orders-retry-button {
@@ -798,7 +798,7 @@
 }
 
 .orders-page button:focus-visible {
-  outline: 3px solid rgba(247, 213, 111, 0.4);
+  outline: 3px solid rgba(11, 159, 91, 0.4);
   outline-offset: 2px;
 }
 

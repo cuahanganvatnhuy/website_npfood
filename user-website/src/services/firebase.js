@@ -4,14 +4,14 @@ import { getDatabase } from "firebase/database";
 import { getAnalytics } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyB8HJ1QFB9ooGomOpPAnUneop5lq-rDA9I",
-  authDomain: "hatvietfood-94fde.firebaseapp.com",
-  databaseURL: "https://hatvietfood-94fde-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "hatvietfood-94fde",
-  storageBucket: "hatvietfood-94fde.firebasestorage.app",
-  messagingSenderId: "711674014647",
-  appId: "1:711674014647:web:99dc84fb4caa56527ed632",
-  measurementId: "G-XYSH8J1EKP"
+  apiKey: "AIzaSyBE3I9inSpoRbkhmf8iaRANtxI5jqL0X2s",
+  authDomain: "course-management-e4a28.firebaseapp.com",
+  databaseURL: "https://course-management-e4a28-default-rtdb.firebaseio.com",
+  projectId: "course-management-e4a28",
+  storageBucket: "course-management-e4a28.firebasestorage.app",
+  messagingSenderId: "191236422828",
+  appId: "1:191236422828:web:3c6d693158bd62d029f309",
+  measurementId: "G-TNF4733HC7"
 };
 
 const app = initializeApp(firebaseConfig);

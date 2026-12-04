@@ -56,15 +56,15 @@ function SeoMetadata() {
     document.getElementById('news-article-json-ld')?.remove();
 
     if (pathname === '/news') {
-      const description = 'Tin tức, mẹo sử dụng và thông tin hữu ích về thực phẩm từ Hạt Việt Food.';
-      document.title = 'Tin tức | Hạt Việt Food';
+      const description = 'Tin tức, mẹo sử dụng và thông tin hữu ích về thực phẩm từ NP Food.';
+      document.title = 'Tin tức | NP Food';
       updateMetaTag('name', 'description', description);
-      updateMetaTag('property', 'og:title', 'Tin tức | Hạt Việt Food');
+      updateMetaTag('property', 'og:title', 'Tin tức | NP Food');
       updateMetaTag('property', 'og:description', description);
       updateMetaTag('property', 'og:type', 'website');
       updateMetaTag('property', 'og:image', defaultSeoSettings.shareImageUrl);
       updateMetaTag('name', 'twitter:card', 'summary_large_image');
-      updateMetaTag('name', 'twitter:title', 'Tin tức | Hạt Việt Food');
+      updateMetaTag('name', 'twitter:title', 'Tin tức | NP Food');
       updateMetaTag('name', 'twitter:description', description);
       updateMetaTag('name', 'twitter:image', defaultSeoSettings.shareImageUrl);
       return () => { active = false; };

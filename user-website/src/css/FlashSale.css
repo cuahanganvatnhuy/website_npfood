@@ -18,7 +18,7 @@
 }
 
 .store-flash-sale-eyebrow {
-  color: #ffbf00;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 650;
   letter-spacing: 0.12em;
@@ -26,7 +26,7 @@
 
 .store-flash-sale-heading h1 {
   margin-top: 6px;
-  color: #ffbf00;
+  color: #07834b;
   font-size: clamp(2rem, 3.2vw, 2.8rem);
   font-weight: 650;
   line-height: 1.15;
@@ -74,7 +74,7 @@
   justify-items: center;
   gap: 10px;
   padding: 28px;
-  border: 1px dashed #e0dbcd;
+  border: 1px dashed #d8e0cd;
   border-radius: 17px;
   background: #fff;
   color: #718067;
@@ -100,8 +100,8 @@
   margin-top: 4px;
   padding: 0 13px;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   font-size: 0.8rem;
   font-weight: 550;
   text-decoration: none;
@@ -112,8 +112,8 @@
   padding: 0 13px;
   border: 0;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #30271f;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.8rem;
@@ -121,7 +121,7 @@
 }
 
 .store-flash-sale-error strong {
-  color: #a18537;
+  color: #a14837;
 }
 
 @media (max-width: 1050px) {

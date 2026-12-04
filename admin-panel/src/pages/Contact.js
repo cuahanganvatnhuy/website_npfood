@@ -151,7 +151,7 @@ const Contact = () => {
               </div>
               <div className="store-contact-preview-body">
                 <div className="store-contact-preview-mark">NP</div>
-                <h3>Hạt Việt Food</h3>
+                <h3>NP Food</h3>
                 <p className="store-contact-preview-caption">Luôn sẵn sàng hỗ trợ bạn</p>
                 <div className="store-contact-preview-list">
                   <div><span>ĐỊA CHỈ</span><p>{contactInfo.address || 'Chưa cập nhật địa chỉ'}</p></div>

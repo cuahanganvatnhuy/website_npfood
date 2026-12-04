@@ -1,13 +1,13 @@
 :root {
-  --primary-color: #f7d56f;
-  --primary-dark: #f7d56f;
-  --primary-light: #fff0bd;
-  --accent-color: #f7d56f;
+  --primary-color: #0b9f5b;
+  --primary-dark: #07834b;
+  --primary-light: #72d99c;
+  --accent-color: #32bd76;
 }
 
 .dashboard-container {
   min-height: 100%;
-  background: #fff9e8;
+  background: #f5fbf7;
 }
 
 .dashboard-page {
@@ -27,7 +27,7 @@
 .dashboard-eyebrow,
 .dashboard-section-kicker {
   display: inline-block;
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.68rem;
   font-weight: 500;
   letter-spacing: 0.1em;
@@ -35,7 +35,7 @@
 
 .dashboard-welcome h2 {
   margin-top: 5px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2.2vw, 1.9rem);
   font-weight: 500;
   line-height: 1.2;
@@ -65,8 +65,8 @@
   height: 36px;
   place-items: center;
   border-radius: 10px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 1.1rem;
 }
 
@@ -100,7 +100,7 @@
 }
 
 .dashboard-today button:hover {
-  background: #f1ecde;
+  background: #dcf3e5;
 }
 
 .dashboard-today button:disabled {
@@ -141,25 +141,25 @@
   flex: 0 0 44px;
   place-items: center;
   border-radius: 13px;
-  background: linear-gradient(145deg, #f7d56f, #e8c35f);
-  color: #3a2a19;
+  background: linear-gradient(145deg, #0b9f5b, #07834b);
+  color: white;
   font-size: 1.15rem;
 }
 
 .stat-icon.green {
-  background: linear-gradient(145deg, #f7d56f, #e8c35f);
+  background: linear-gradient(145deg, #31bd73, #0b9f5b);
 }
 
 .stat-icon.purple {
-  background: linear-gradient(145deg, #f7d56f, #e8c35f);
+  background: linear-gradient(145deg, #71d69a, #108951);
 }
 
 .stat-icon.orange {
-  background: linear-gradient(145deg, #f7d56f, #e8c35f);
+  background: linear-gradient(145deg, #8fe0b0, #31bd73);
 }
 
 .stat-icon.gold {
-  background: linear-gradient(145deg, #f7d56f, #e8c35f);
+  background: linear-gradient(145deg, #31bd73, #07834b);
   font-size: 1.35rem;
   font-weight: 500;
 }
@@ -188,7 +188,7 @@
 }
 
 .stat-card.revenue .stat-value {
-  color: #5b4c16;
+  color: #315b16;
   font-size: clamp(1.08rem, 1.4vw, 1.45rem);
 }
 
@@ -232,14 +232,14 @@
 
 .dashboard-section-heading > a {
   flex: 0 0 auto;
-  color: #7a6a34;
+  color: #557a34;
   font-size: 0.76rem;
   font-weight: 500;
   text-decoration: none;
 }
 
 .dashboard-section-heading > a:hover {
-  color: #f7d56f;
+  color: #07834b;
 }
 
 .dashboard-section-heading > a span {
@@ -269,7 +269,7 @@
 .order-status-card:hover {
   transform: translateY(-1px);
   border-color: #d5e3c9;
-  background: #faf9f4;
+  background: #f8fbf3;
 }
 
 .order-status-icon {
@@ -291,13 +291,13 @@
 }
 
 .order-status-card.delivered .order-status-icon {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
 }
 
 .order-status-card.cancelled .order-status-icon {
-  background: #fbfaec;
-  color: #b3aa4c;
+  background: #fbefec;
+  color: #b35d4c;
 }
 
 .order-status-copy {
@@ -365,7 +365,7 @@
 
 .recent-order-row:hover .recent-order-details strong,
 .inventory-row:hover .inventory-product-name {
-  color: #f7d56f;
+  color: #0b9f5b;
 }
 
 .recent-order-icon {
@@ -385,13 +385,13 @@
 }
 
 .recent-order-icon.delivered {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
 }
 
 .recent-order-icon.cancelled {
-  background: #fbfaec;
-  color: #b3aa4c;
+  background: #fbefec;
+  color: #b35d4c;
 }
 
 .recent-order-details {
@@ -442,13 +442,13 @@
 }
 
 .recent-order-status.delivered {
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #07834b;
 }
 
 .recent-order-status.cancelled {
-  background: #fbfaec;
-  color: #a89e40;
+  background: #fbefec;
+  color: #a85040;
 }
 
 .inventory-row {
@@ -493,8 +493,8 @@
 }
 
 .inventory-stock.out {
-  background: #fbfaec;
-  color: #a89e40;
+  background: #fbefec;
+  color: #a85040;
 }
 
 .inventory-more {
@@ -557,7 +557,7 @@
 .quick-action-card:hover {
   transform: translateY(-1px);
   border-color: #d5e3c9;
-  background: #faf9f4;
+  background: #f8fbf3;
 }
 
 .quick-action-icon {
@@ -567,8 +567,8 @@
   flex: 0 0 36px;
   place-items: center;
   border-radius: 11px;
-  background: #f6f2e9;
-  color: #f7d56f;
+  background: #e8f7ef;
+  color: #0b9f5b;
   font-size: 1.1rem;
 }
 
@@ -578,8 +578,8 @@
 }
 
 .quick-action-icon.orange {
-  background: #fbfaec;
-  color: #b3ac4e;
+  background: #fbefec;
+  color: #b3604e;
 }
 
 .quick-action-icon.blue {
@@ -673,7 +673,7 @@
 }
 
 .status-active {
-  color: #847437;
+  color: #378451;
 }
 
 .dashboard-loading,
@@ -692,7 +692,7 @@
 }
 
 .dashboard-load-error strong {
-  color: #a89e40;
+  color: #a85040;
 }
 
 .dashboard-load-error p {
@@ -704,8 +704,8 @@
   padding: 0 13px;
   border: 0;
   border-radius: 8px;
-  background: #f7d56f;
-  color: #3a2a19;
+  background: #0b9f5b;
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.76rem;

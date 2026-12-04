@@ -1,6 +1,6 @@
-const FIREBASE_API_KEY = 'AIzaSyB8HJ1QFB9ooGomOpPAnUneop5lq-rDA9I';
-const FIREBASE_DATABASE_URL = 'https://hatvietfood-94fde-default-rtdb.asia-southeast1.firebasedatabase.app';
-const ADMIN_EMAILS = ['admin@gmail.com', 'adminhatviet@gmail.com'];
+const FIREBASE_API_KEY = 'AIzaSyBE3I9inSpoRbkhmf8iaRANtxI5jqL0X2s';
+const FIREBASE_DATABASE_URL = 'https://course-management-e4a28-default-rtdb.firebaseio.com';
+const ADMIN_EMAIL = 'admin@gmail.com';
 const EMAIL_SETTINGS_PROPERTY = 'NPFOOD_EMAIL_SETTINGS';
 
 function doPost(event) {
@@ -29,7 +29,7 @@ function doPost(event) {
 
 function configureEmail_(payload) {
   const user = verifyFirebaseUser_(payload.idToken);
-  if (!ADMIN_EMAILS.includes(String(user.email || '').toLowerCase())) throw new Error('Administrator access required.');
+  if (user.email !== ADMIN_EMAIL) throw new Error('Administrator access required.');
 
   const input = payload.settings || {};
   const recipientEmail = String(input.recipientEmail || '').trim();
@@ -51,13 +51,13 @@ function configureEmail_(payload) {
 
 function sendTestEmail_(payload) {
   const user = verifyFirebaseUser_(payload.idToken);
-  if (!ADMIN_EMAILS.includes(String(user.email || '').toLowerCase())) throw new Error('Administrator access required.');
+  if (user.email !== ADMIN_EMAIL) throw new Error('Administrator access required.');
 
   const settings = loadEmailSettings_();
   if (!settings.recipientEmail) throw new Error('Save a recipient email before testing.');
   MailApp.sendEmail(
     settings.recipientEmail,
-    'Hạt Việt Food - Email test',
+    'NP Food - Email test',
     'Email notifications are connected to your Google Apps Script account.'
   );
   return 'Test email sent.';
@@ -86,7 +86,7 @@ function sendOrderEmail_(payload) {
       throw new Error('The order does not belong to the authenticated customer.');
     }
 
-    const subject = 'Hạt Việt Food - Đơn hàng mới ' + String(order.orderNumber || orderId);
+    const subject = 'NP Food - Đơn hàng mới ' + String(order.orderNumber || orderId);
     MailApp.sendEmail(settings.recipientEmail, subject, formatOrderEmail_(order));
     cache.put(cacheKey, 'sent', 21600);
     return 'Order email sent.';
@@ -136,14 +136,14 @@ function sendChatEmail_(payload) {
 
     senderName = senderName || 'Khách hàng';
     text = text || 'Khách hàng đã gửi tin nhắn chat.';
-    const subject = 'Hạt Việt Food - Tin nhắn chat mới từ ' + senderName;
+    const subject = 'NP Food - Tin nhắn chat mới từ ' + senderName;
     const body = [
       'Bạn có tin nhắn chat mới từ ' + senderName + '.',
       email ? 'Email: ' + email : '',
       text ? 'Nội dung: ' + text : '',
       productName ? 'Sản phẩm: ' + productName : '',
       '',
-      'Vui lòng mở trang quản trị HẠT VIỆT FOOD để xem và trả lời cuộc trò chuyện.'
+      'Vui lòng mở trang quản trị NP FOOD để xem và trả lời cuộc trò chuyện.'
     ].filter(function(line) { return line !== ''; }).join('\n');
 
     MailApp.sendEmail(settings.recipientEmail, subject, body);
@@ -214,7 +214,7 @@ function formatOrderEmail_(order) {
   });
 
   return [
-    'Có đơn hàng mới trên Hạt Việt Food.',
+    'Có đơn hàng mới trên NP Food.',
     '',
     'Mã đơn: ' + String(order.orderNumber || ''),
     'Khách hàng: ' + String(customer.name || ''),

@@ -14,7 +14,7 @@
 }
 
 .promotion-eyebrow {
-  color: #f7d56f;
+  color: #07834b;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -22,7 +22,7 @@
 
 .promotion-page-heading h2 {
   margin-top: 6px;
-  color: #f7d56f;
+  color: #07834b;
   font-size: clamp(1.45rem, 2vw, 1.9rem);
   font-weight: 600;
 }
@@ -42,9 +42,9 @@
   padding: 0 16px;
   border: 0;
   border-radius: 10px;
-  background: linear-gradient(135deg, #f7d56f, #e8c35f);
-  box-shadow: 0 5px 13px rgba(135, 116, 37, 0.16);
-  color: #3a2a19;
+  background: linear-gradient(135deg, #0b9f5b, #07834b);
+  box-shadow: 0 5px 13px rgba(7, 131, 75, 0.16);
+  color: #fff;
   cursor: pointer;
   font: inherit;
   font-size: 0.84rem;
@@ -54,7 +54,7 @@
 
 .promotion-primary-button:hover:not(:disabled) {
   transform: translateY(-1px);
-  box-shadow: 0 8px 18px rgba(135, 116, 37, 0.2);
+  box-shadow: 0 8px 18px rgba(7, 131, 75, 0.2);
 }
 
 .promotion-primary-button > span {
@@ -82,7 +82,7 @@
   border: 1px solid #e8eddc;
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 5px 16px rgba(135, 116, 37, 0.05);
+  box-shadow: 0 5px 16px rgba(7, 131, 75, 0.05);
 }
 
 .promotion-stats article > span {
@@ -109,7 +109,7 @@
 }
 
 .promotion-stats strong {
-  color: #3d351a;
+  color: #263d1a;
   font-size: 1.2rem;
 }
 
@@ -151,7 +151,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 9px;
   background: #fff;
-  color: #6b5a21;
+  color: #416b21;
   cursor: pointer;
   font: inherit;
   font-size: 0.8rem;
@@ -212,7 +212,7 @@
 }
 
 .voucher-code {
-  color: #5f501a;
+  color: #365f1a;
   font-size: 0.87rem;
   letter-spacing: 0.04em;
 }
@@ -228,7 +228,7 @@
   padding: 6px 9px;
   border-radius: 999px;
   background: #f3f5ec;
-  color: #74683b;
+  color: #55743b;
   font-size: 0.72rem;
   font-weight: 500;
   white-space: nowrap;
@@ -265,7 +265,7 @@
 .voucher-choice-option:hover:not(:disabled) {
   transform: translateY(-2px);
   border-color: #9ab979;
-  background: #f8f6f0;
+  background: #f5f9ef;
 }
 
 .voucher-choice-option > span {
@@ -274,13 +274,13 @@
   height: 38px;
   place-items: center;
   border-radius: 11px;
-  background: #f6f2e9;
-  color: #79651e;
+  background: #e8f7ef;
+  color: #4a791e;
   font-size: 1.15rem;
 }
 
 .voucher-choice-option strong {
-  color: #50451d;
+  color: #2f501d;
   font-size: 0.9rem;
 }
 
@@ -312,16 +312,16 @@
   display: inline-flex;
   padding: 6px 9px;
   border-radius: 999px;
-  background: #f5f1e8;
-  color: #79682b;
+  background: #eef6e7;
+  color: #4c792b;
   font-size: 0.71rem;
   font-weight: 500;
   white-space: nowrap;
 }
 
 .voucher-status.inactive {
-  background: #fffeed;
-  color: #a19837;
+  background: #fff0ed;
+  color: #a14837;
 }
 
 .voucher-actions {
@@ -335,7 +335,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 7px;
   background: #fff;
-  color: #6b5a21;
+  color: #416b21;
   cursor: pointer;
   font: inherit;
   font-size: 0.7rem;
@@ -343,23 +343,23 @@
 }
 
 .voucher-actions button:hover {
-  background: #f6f4ee;
+  background: #f3f7ed;
 }
 
 .voucher-actions button.danger {
-  border-color: #f0f0da;
-  background: #fffff6;
-  color: #a19837;
+  border-color: #f0dfda;
+  background: #fff8f6;
+  color: #a14837;
 }
 
 .voucher-actions button.permanent-delete {
-  border-color: #e8e5c0;
-  background: #a3962d;
+  border-color: #e8c7c0;
+  background: #a33e2d;
   color: #fff;
 }
 
 .voucher-actions button.permanent-delete:hover {
-  background: #877b20;
+  background: #872e20;
 }
 
 .promotion-state {
@@ -392,7 +392,7 @@
 }
 
 .promotion-error strong {
-  color: #a19837;
+  color: #a14837;
 }
 
 .promotion-state > button:not(.promotion-primary-button) {
@@ -401,7 +401,7 @@
   border: 1px solid #dfe7d5;
   border-radius: 8px;
   background: #fff;
-  color: #6b5a21;
+  color: #416b21;
   cursor: pointer;
 }
 
@@ -424,7 +424,7 @@
   border: 1px solid #edf0e8;
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 24px 70px rgba(32, 28, 14, 0.25);
+  box-shadow: 0 24px 70px rgba(20, 32, 14, 0.25);
 }
 
 .promotion-modal > header {
@@ -438,7 +438,7 @@
 
 .promotion-modal > header h3 {
   margin-top: 5px;
-  color: #3d351a;
+  color: #263d1a;
   font-size: 1.18rem;
 }
 
@@ -488,8 +488,8 @@
 
 .promotion-form-grid input:focus,
 .promotion-form-grid select:focus {
-  border-color: #a18e4b;
-  outline: 3px solid rgba(247, 213, 111, 0.12);
+  border-color: #78a14b;
+  outline: 3px solid rgba(11, 159, 91, 0.12);
 }
 
 .promotion-form-grid label > small {
@@ -507,7 +507,7 @@
 .promotion-checkbox input {
   width: 16px;
   height: 16px;
-  accent-color: #f7d56f;
+  accent-color: #0b9f5b;
 }
 
 .promotion-modal form > footer {

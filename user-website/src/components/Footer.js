@@ -18,7 +18,8 @@ const Footer = () => {
         <div className="store-footer-main">
           <div className="store-footer-brand">
             <Link to="/" className="store-footer-logo">
-              <img src="/hatviet-logo.png" alt="Hạt Việt Food" />
+              <img src="/logo.png" alt="" />
+              <span>NP FOOD</span>
             </Link>
             <p>Sản phẩm chọn lọc, gửi trọn hương vị và sự chăm chút đến gia đình bạn.</p>
             <span className="store-footer-tagline">DINH DƯỠNG TRỌN VẸN</span>
@@ -26,7 +27,7 @@ const Footer = () => {
           <div className="store-footer-column">
             <h3>Khám phá</h3>
             <Link to="/products">Sản phẩm</Link>
-            <Link to="/about">Về Hạt Việt Food</Link>
+            <Link to="/about">Về NP Food</Link>
             <Link to="/news">Tin tức</Link>
           </div>
           <div className="store-footer-column">
@@ -48,7 +49,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="store-footer-bottom">
-          <span>© {new Date().getFullYear()} Hạt Việt Food. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} NP Food. All rights reserved.</span>
           <span>Chăm chút từng lựa chọn của bạn.</span>
         </div>
       </div>

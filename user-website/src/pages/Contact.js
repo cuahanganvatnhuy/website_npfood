@@ -59,14 +59,14 @@ const Contact = () => {
   return (
     <div className="contact-page">
       <div className="container">
-        <div className="contact-brand" aria-label="Hạt Việt Food - Dinh dưỡng trọn vẹn">
-          <img src="/hatviet-logo.png" alt="Hạt Việt Food" />
+        <div className="contact-brand" aria-label="NP Food - Dinh dưỡng trọn vẹn">
+          <img src="/logo.png" alt="" />
           <div className="contact-brand-copy">
-            <strong>HẠT VIỆT FOOD</strong>
+            <strong>NP FOOD</strong>
             <span>DINH DƯỠNG TRỌN VẸN</span>
           </div>
         </div>
-        <h1 className="page-title">Liên hệ Hạt Việt Food</h1>
+        <h1 className="page-title">Liên hệ NP Food</h1>
         
         <div className="contact-content">
           {/* Contact Information */}

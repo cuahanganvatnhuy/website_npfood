@@ -86,7 +86,7 @@ const News = () => {
       content: newsItem.content || '',
       summary: newsItem.summary || '',
       slug: newsItem.slug || createNewsSlug(newsItem.title),
-      metaTitle: newsItem.metaTitle || truncateText(newsItem.title ? `${newsItem.title} | Hạt Việt Food` : '', 70),
+      metaTitle: newsItem.metaTitle || truncateText(newsItem.title ? `${newsItem.title} | NP Food` : '', 70),
       metaDescription: newsItem.metaDescription || createMetaDescription(newsItem.summary, newsItem.content),
       imageUrl: newsItem.imageUrl || '',
       imageAlt: newsItem.imageAlt || newsItem.title || '',
@@ -118,7 +118,7 @@ const News = () => {
       ...formData,
       content: sanitizeNewsContent(formData.content),
       slug: createNewsSlug(formData.slug) || createNewsSlug(formData.title),
-      metaTitle: truncateText(formData.metaTitle || `${formData.title} | Hạt Việt Food`, 70),
+      metaTitle: truncateText(formData.metaTitle || `${formData.title} | NP Food`, 70),
       metaDescription: truncateText(
         formData.metaDescription || createMetaDescription(formData.summary, formData.content),
         160
@@ -332,7 +332,7 @@ const News = () => {
                         ...current,
                         title,
                         slug: editingNews ? current.slug : createNewsSlug(title),
-                        metaTitle: truncateText(title ? `${title} | Hạt Việt Food` : '', 70),
+                        metaTitle: truncateText(title ? `${title} | NP Food` : '', 70),
                         imageAlt: title
                       }));
                     }}

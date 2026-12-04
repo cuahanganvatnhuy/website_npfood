@@ -57,7 +57,7 @@ const FlashSale = ({ addToCart }) => {
           <div className="store-flash-sale-state">
             <span aria-hidden="true">⚡</span>
             <strong>Hiện chưa có Flash Sale đang diễn ra</strong>
-            <p>Hãy quay lại sau hoặc xem các sản phẩm khác của Hạt Việt Food.</p>
+            <p>Hãy quay lại sau hoặc xem các sản phẩm khác của NP Food.</p>
             <Link to="/products">Xem sản phẩm</Link>
           </div>
         ) : (
